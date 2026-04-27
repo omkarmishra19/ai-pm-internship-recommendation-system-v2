@@ -1,0 +1,34 @@
+# =========================
+# Java / Spring Boot
+# =========================
+target/
+*.jar
+
+# =========================
+# Node / Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# =========================
+# Uploads (IMPORTANT)
+# =========================
+internship-recommendation-system/uploads/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
