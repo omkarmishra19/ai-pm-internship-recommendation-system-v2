@@ -42,7 +42,7 @@ public class RecommendationChatService {
 
         // ── Keep ALL matches for the UI ──────────────────────────────────
         List<RecommendationResponse> allMatches = filtered.stream()
-                .sorted(Comparator.comparingDouble(RecommendationResponse::getScore).reversed())
+                .sorted(buildFilterAwareComparator(filters))
                 .collect(Collectors.toList());
 
         // ── Limit to top 20 ONLY for the AI Context (to prevent token overflow) ──
@@ -150,6 +150,39 @@ public class RecommendationChatService {
         cityAliases.put("ahmedabad", "ahmedabad");
         cityAliases.put("jaipur", "jaipur");
         cityAliases.put("chandigarh", "chandigarh");
+        cityAliases.put("lucknow", "lucknow");
+        cityAliases.put("bhopal", "bhopal");
+        cityAliases.put("indore", "indore");
+        cityAliases.put("nagpur", "nagpur");
+        cityAliases.put("patna", "patna");
+        cityAliases.put("ranchi", "ranchi");
+        cityAliases.put("raipur", "raipur");
+        cityAliases.put("bhubaneswar", "bhubaneswar");
+        cityAliases.put("cuttack", "cuttack");
+        cityAliases.put("thiruvananthapuram", "thiruvananthapuram");
+        cityAliases.put("trivandrum", "thiruvananthapuram");
+        cityAliases.put("alappuzha", "alappuzha");
+        cityAliases.put("kozhikode", "kozhikode");
+        cityAliases.put("calicut", "kozhikode");
+        cityAliases.put("coimbatore", "coimbatore");
+        cityAliases.put("visakhapatnam", "visakhapatnam");
+        cityAliases.put("vizag", "visakhapatnam");
+        cityAliases.put("surat", "surat");
+        cityAliases.put("vadodara", "vadodara");
+        cityAliases.put("rajkot", "rajkot");
+        cityAliases.put("shimla", "shimla");
+        cityAliases.put("dehradun", "dehradun");
+        cityAliases.put("guwahati", "guwahati");
+        cityAliases.put("imphal", "imphal");
+        cityAliases.put("agartala", "agartala");
+        cityAliases.put("mysuru", "mysuru");
+        cityAliases.put("mysore", "mysuru");
+        cityAliases.put("hubli", "hubli");
+        cityAliases.put("nashik", "nashik");
+        cityAliases.put("aurangabad", "aurangabad");
+        cityAliases.put("varanasi", "varanasi");
+        cityAliases.put("agra", "agra");
+        cityAliases.put("jodhpur", "jodhpur");
 
         String[] words = msg.split("\\s+");
         for (String word : words) {
@@ -226,9 +259,25 @@ public class RecommendationChatService {
             }
         }
 
+        if (f.role == null) {
+            Matcher rolePhrase = Pattern.compile("(?:show|find|need|want|looking for|search)\\s+([a-z ]{3,45}?)\\s+internships?").matcher(msg);
+            if (rolePhrase.find()) {
+                String candidate = rolePhrase.group(1)
+                        .replaceAll("\\b(remote|hybrid|onsite|on site|government|approved|bangalore|bengaluru|banglore|mumbai|delhi|hyderabad|pune|chennai)\\b", "")
+                        .replaceAll("\\s+", " ")
+                        .trim();
+                if (candidate.length() >= 3) {
+                    f.role = candidate;
+                }
+            }
+        }
+
         // ── Govt approved detection ─────────────────────────────────────────
         if (msg.contains("government") || msg.contains("govt") || msg.contains("approved")
-                || msg.contains("aicte") || msg.contains("ugc") || msg.contains("nasscom")) {
+                || msg.contains("aicte") || msg.contains("ugc") || msg.contains("nasscom")
+                || msg.contains("tulip") || msg.contains("nulm") || msg.contains("amrut")
+                || msg.contains("sbm") || msg.contains("swachh") || msg.contains("day-nulm")
+                || msg.contains("mohua") || msg.contains("urban learning") || msg.contains("municipal")) {
             f.govtApproved = true;
         }
 
@@ -249,13 +298,54 @@ public class RecommendationChatService {
             if (f.mode != null && !normalize(r.getMode()).contains(f.mode)) return false;
             if (f.govtApproved && !r.isGovernmentApproved()) return false;
             if (f.role != null) {
-                String combined = normalize(r.getTitle()) + " " + normalize(r.getDescription());
+                String combined = normalize(r.getTitle()) + " " + normalize(r.getDescription()) + " "
+                        + normalize(r.getCompanyName()) + " " + normalize(r.getOrganizationName());
                 boolean roleMatch = combined.contains(f.role)
                         || r.getMatchedSkills().stream().anyMatch(s -> normalize(s).contains(f.role));
                 if (!roleMatch) return false;
             }
             return true;
         }).collect(Collectors.toList());
+    }
+
+    private Comparator<RecommendationResponse> buildFilterAwareComparator(ParsedFilters filters) {
+        Comparator<RecommendationResponse> comparator = Comparator
+                .comparingDouble(RecommendationResponse::getScore)
+                .reversed();
+
+        if (filters.stipendMin != null && filters.stipendMax != null && filters.stipendMin.equals(filters.stipendMax)) {
+            int target = filters.stipendMin;
+            comparator = Comparator
+                    .comparingInt((RecommendationResponse rec) -> Math.abs(rec.getStipend() - target))
+                    .thenComparing(comparator);
+        } else if (filters.stipendMin != null) {
+            comparator = Comparator
+                    .comparingInt((RecommendationResponse rec) -> rec.getStipend() >= filters.stipendMin ? 0 : 1)
+                    .thenComparing(comparator);
+        }
+
+        if (filters.city != null) {
+            comparator = Comparator
+                    .comparingInt((RecommendationResponse rec) -> normalize(rec.getLocation()).contains(filters.city) ? 0 : 1)
+                    .thenComparing(comparator);
+        }
+
+        if (filters.role != null) {
+            comparator = Comparator
+                    .comparingInt((RecommendationResponse rec) -> {
+                        String combined = normalize(rec.getTitle()) + " " + normalize(rec.getDescription());
+                        return combined.contains(filters.role) ? 0 : 1;
+                    })
+                    .thenComparing(comparator);
+        }
+
+        if (filters.govtApproved) {
+            comparator = Comparator
+                    .comparingInt((RecommendationResponse rec) -> rec.isGovernmentApproved() ? 0 : 1)
+                    .thenComparing(comparator);
+        }
+
+        return comparator;
     }
 
     // ── Answer Generation ───────────────────────────────────────────────────
@@ -276,7 +366,7 @@ public class RecommendationChatService {
             List<Map<String, Object>> messages = List.of(
                     Map.of("role", "system", "content",
                             "You are the 'SkillPilot Career Counselor', an advanced AI at Lovely Professional University. "
-                            + "Your goal is to match students with the most relevant internships from the 4,500+ active roles in the database. "
+                            + "Your goal is to match students with the most relevant internships from the 5,400+ active roles in the database (including 933 verified TULIP and civic-tech internships). "
                             + "1. ALWAYS analyze the student's skills and interests before recommending. "
                             + "2. Mention WHY a specific internship is a good fit (e.g., 'Matches your Java skills'). "
                             + "3. Be encouraging, precise, and professional. "
@@ -373,7 +463,7 @@ public class RecommendationChatService {
             } else if (filters.stipendMin != null && filters.stipendMin.equals(filters.stipendMax)) {
                 lines.add("SkillPilot Notice: No internships found with the **exact stipend of Rs." + filters.stipendMin + "**. Here are the closest matches for you:");
             } else {
-                lines.add("SkillPilot Notice: No internships perfectly matched all your filters. Showing the best alternative matches from our 4,500+ database:");
+                lines.add("SkillPilot Notice: No internships perfectly matched all your filters. Showing the best alternative matches from our 5,400+ database:");
             }
         } else {
             String filterSummary = filters.stipendMin != null && filters.stipendMin.equals(filters.stipendMax) 

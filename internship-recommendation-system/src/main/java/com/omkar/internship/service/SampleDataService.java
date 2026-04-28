@@ -27,6 +27,9 @@ public class SampleDataService {
     @Autowired
     private SkillResolverService skillResolverService;
 
+    @Autowired
+    private TulipDataService tulipDataService;
+
     // ── Seed data pools ────────────────────────────────────────────────────
 
     private static final List<String[]> COMPANIES = List.of(
@@ -253,5 +256,7 @@ public class SampleDataService {
 
             internshipRepository.save(internship);
         }
+
+        tulipDataService.createTulipDatasetInternships();
     }
 }

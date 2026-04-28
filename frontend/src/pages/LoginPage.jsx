@@ -41,19 +41,20 @@ function LoginPage() {
       <div className="auth-orb-slow absolute bottom-[10%] left-[18%] h-72 w-72 rounded-full bg-violet-400/10 blur-3xl dark:bg-violet-600/12" />
 
       <div className="relative flex min-h-screen items-center justify-center px-4 py-8 sm:px-6">
-        <div className="w-full max-w-2xl">
+        <div className="w-full max-w-6xl">
           <div className="space-y-12 text-center">
             <div className="space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 dark:bg-indigo-900/20 dark:border-indigo-900/50">
                 <span className="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
                 <span className="text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:text-indigo-400">System Live</span>
               </div>
-              <h1 className="mx-auto max-w-4xl font-display text-4xl leading-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
-                AI Internship Recommendation
+              <h1 className="mx-auto max-w-6xl text-center font-display text-3xl leading-tight text-slate-900 dark:text-white sm:text-4xl lg:text-6xl font-extrabold tracking-tight">
+                <span className="block whitespace-nowrap text-center">AI-Based Internship Recommendation</span>
+                <span className="block whitespace-nowrap text-center">Engine for PM Internship</span>
               </h1>
             </div>
 
-            <section className="relative">
+            <section className="relative mx-auto w-full max-w-2xl">
               <div className="auth-card-glow opacity-50 dark:opacity-100" />
               <form
                 className="rounded-[40px] border border-white/40 bg-white/70 p-8 sm:p-12 shadow-2xl backdrop-blur-2xl dark:border-white/10 dark:bg-white/5 dark:shadow-none"

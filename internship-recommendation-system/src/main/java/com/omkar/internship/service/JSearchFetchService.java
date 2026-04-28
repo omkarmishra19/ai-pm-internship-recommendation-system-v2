@@ -133,15 +133,15 @@ public class JSearchFetchService {
         headers.set("X-RapidAPI-Key", rapidApiKey);
         headers.set("X-RapidAPI-Host", jsearchHost);
 
-        String url = UriComponentsBuilder.fromHttpUrl(jsearchUrl)
+        String url = UriComponentsBuilder.fromUriString(jsearchUrl)
             .queryParam("query", query)
             .queryParam("page", page)
             .queryParam("num_pages", 1)
             .queryParam("country", "in")
             .build().toUriString();
 
-        ResponseEntity<Map> response = restTemplate.exchange(
-            url, HttpMethod.GET, new HttpEntity<>(headers), Map.class);
+        ResponseEntity<Map<String, Object>> response = restTemplate.exchange(
+            url, HttpMethod.GET, new HttpEntity<>(headers), (Class<Map<String, Object>>) (Class<?>) Map.class);
 
         if (response.getStatusCode() != HttpStatus.OK || response.getBody() == null) return null;
 
@@ -158,6 +158,7 @@ public class JSearchFetchService {
         String country = getString(job, "job_country");
         String description = getString(job, "job_description");
         String applyLink = getString(job, "job_apply_link");
+        String sourceUrl = (applyLink != null && !applyLink.isBlank()) ? applyLink : jobId;
         Boolean isRemote = getBoolean(job, "job_is_remote");
 
         // Employer / company
@@ -201,7 +202,7 @@ public class JSearchFetchService {
         internship.setCity(city != null ? city : location);
         internship.setOrganizationName(employer != null ? employer : "Unknown");
         internship.setSourceName("JSearch (RapidAPI)");
-        internship.setSourceUrl(jobId); // Use jobId as unique key for dedup
+        internship.setSourceUrl(sourceUrl);
         internship.setGovernmentApproved(false);
         internship.setDeadline(deadline);
         internship.setMode(Boolean.TRUE.equals(isRemote) ? "Remote" : "Onsite");

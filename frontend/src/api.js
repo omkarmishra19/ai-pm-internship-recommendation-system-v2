@@ -255,6 +255,29 @@ export async function getInternships(token) {
   });
 }
 
+export async function getInternshipsCount(token) {
+  return request('/api/internships/count', {
+    method: 'GET',
+    headers: authHeaders(token)
+  });
+}
+
+export async function searchInternships(token, filters = {}) {
+  const params = new URLSearchParams();
+
+  Object.entries(filters).forEach(([key, value]) => {
+    if (value !== undefined && value !== null && value !== '') {
+      params.set(key, String(value));
+    }
+  });
+
+  const query = params.toString();
+  return request(`/api/internships/search${query ? `?${query}` : ''}`, {
+    method: 'GET',
+    headers: authHeaders(token)
+  });
+}
+
 export async function createInternship(token, payload) {
   return request('/api/internships', {
     method: 'POST',
@@ -329,6 +352,13 @@ export async function getAdminStudentProfiles(token) {
   });
 }
 
+export async function getAdminStudentProfilesCount(token) {
+  return request('/api/admin/student-profiles/count', {
+    method: 'GET',
+    headers: authHeaders(token)
+  });
+}
+
 export async function getAdminInternships(token) {
   return request('/api/admin/internships', {
     method: 'GET',
@@ -366,6 +396,13 @@ export async function getMyApplications(token) {
 
 export async function createSampleInternships(token, count = 1000) {
   return request(`/api/dev/create-sample-internships?count=${count}`, {
+    method: 'POST',
+    headers: authHeaders(token)
+  });
+}
+
+export async function seedTulipInternships(token) {
+  return request('/api/dev/seed-tulip-internships', {
     method: 'POST',
     headers: authHeaders(token)
   });

@@ -51,7 +51,14 @@ class CurrentWorkspaceIntegrationTest {
     @WithMockUser(username = "student@example.com", roles = "STUDENT")
     void currentStudentProfileReturnsProfileForAuthenticatedUser() throws Exception {
         User user = userRepository.save(new User(null, "Student User", "studentuser", "student@example.com", "encoded", Role.STUDENT));
-        studentProfileRepository.save(new StudentProfile(null, 8.6, "Backend", "John Doe", "University of Example", null, 1, user, null));
+        StudentProfile profile = new StudentProfile();
+        profile.setCgpa(8.6);
+        profile.setInterests("Backend");
+        profile.setName("John Doe");
+        profile.setUniversityName("University of Example");
+        profile.setProfileIndex(1);
+        profile.setUser(user);
+        studentProfileRepository.save(profile);
 
         mockMvc.perform(get("/api/student/profile/current"))
                 .andExpect(status().isOk())

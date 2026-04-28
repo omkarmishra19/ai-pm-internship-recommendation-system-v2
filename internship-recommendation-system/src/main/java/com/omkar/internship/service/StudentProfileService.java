@@ -16,15 +16,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
-import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import java.util.Objects;
-import java.util.Set;
+import java.util.*;
 import java.util.stream.Collectors;
 
 @Service
@@ -39,41 +31,10 @@ public class StudentProfileService {
     @Autowired
     private SkillResolverService skillResolverService;
 
+    @Autowired
+    private CareerSignalService careerSignalService;
+
     private static final String UPLOAD_DIR = "uploads/resumes/";
-    private static final Map<String, String> SKILL_ALIASES = buildSkillAliases();
-    private static final Set<String> ANALYTICS_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "SQL", "Excel", "Data Analysis", "Google Analytics", "Power BI", "Tableau",
-            "Python", "R", "Metrics", "KPI", "OKR", "Statistics", "Dashboard"
-    ));
-    private static final Set<String> COMMUNICATION_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "Communication", "Presentation", "Documentation", "Storytelling", "Leadership",
-            "Collaboration", "Cross Functional", "Teamwork", "English", "Writing", "Public Speaking"
-    ));
-    private static final Set<String> MANAGEMENT_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "Management", "Leadership", "Team Management", "Project Management", "Planning",
-            "Decision Making", "Problem Solving", "Time Management", "Ownership", "Coordination"
-    ));
-    private static final Set<String> CODING_LANGUAGE_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "Java", "Python", "C", "C++", "C#", "JavaScript", "TypeScript", "Kotlin", "Swift",
-            "Go", "Rust", "PHP", "Ruby", "Dart", "R", "Scala"
-    ));
-    private static final Set<String> DEVELOPMENT_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "Spring Boot", "React", "React.js", "Express.js", "Node.js", "MongoDB", "MySQL",
-            "PostgreSQL", "Flutter", "Django", "REST API", "HTML", "CSS", "Tailwind CSS",
-            "Next.js", "Angular", "Vue.js", "Firebase", "Redis", "MERN", "Full Stack",
-            "Backend", "Frontend", "Microservices", "System Design", "Scalability"
-    ));
-    private static final Set<String> DEVOPS_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "DevOps", "Git", "GitHub", "Docker", "Kubernetes", "AWS", "Azure", "GCP", "Cloud",
-            "CI/CD", "Jenkins", "Linux", "Nginx", "Terraform"
-    ));
-    private static final Set<String> TECHNICAL_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "AI", "Machine Learning"
-    ));
-    private static final Set<String> TESTING_SIGNALS = new LinkedHashSet<>(Arrays.asList(
-            "Testing", "Unit Testing", "Integration Testing", "Manual Testing", "Automation Testing",
-            "JUnit", "Mockito", "Selenium", "Postman", "QA", "Debugging", "Test Cases"
-    ));
 
     @Transactional
     public StudentProfileResponse createProfile(StudentProfileRequest request, MultipartFile resume) {
@@ -88,7 +49,7 @@ public class StudentProfileService {
         profile.setUser(user);
         profile.setSkills(skillResolverService.resolveSkills(request.getSkillNames()));
         applyCareerInsights(profile, request, null);
-        
+
         List<StudentProfile> existingProfiles = studentProfileRepository.findAllByUserEmail(request.getUserEmail());
         profile.setProfileIndex(existingProfiles.size() + 1);
 
@@ -153,8 +114,6 @@ public class StudentProfileService {
 
         studentProfileRepository.delete(profile);
         studentProfileRepository.flush();
-        
-        // Re-index remaining profiles
         getValidUserProfiles(email);
     }
 
@@ -190,12 +149,12 @@ public class StudentProfileService {
 
     @Transactional
     public StudentProfileResponse getProfileByIndex(String email, Integer index) {
-        getValidUserProfiles(email); // Ensure indices are populated first
+        getValidUserProfiles(email);
         StudentProfile profile = studentProfileRepository.findByUserEmailAndProfileIndex(email, index)
                 .orElseThrow(() -> new RuntimeException("Profile index " + index + " not found for user"));
         return StudentProfileResponse.from(profile);
     }
-    
+
     @Transactional
     public List<StudentProfileResponse> getMyProfiles(String email) {
         return getValidUserProfiles(email).stream().map(StudentProfileResponse::from).toList();
@@ -221,25 +180,34 @@ public class StudentProfileService {
         return studentProfileRepository.findAll().stream().map(StudentProfileResponse::from).toList();
     }
 
+    @Transactional(readOnly = true)
+    public long countProfiles() {
+        return studentProfileRepository.count();
+    }
+
     private void applyCareerInsights(StudentProfile profile, StudentProfileRequest request, MultipartFile resume) {
-        Set<String> extractedSkills = new LinkedHashSet<>();
+        Set<String> profileSignals = new LinkedHashSet<>();
+        if (resume == null || resume.isEmpty()) {
+            profileSignals.addAll(careerSignalService.parseStoredSkills(profile.getExtractedResumeSkills()));
+        }
+
         if (request.getSkillNames() != null) {
-            request.getSkillNames().stream()
-                    .filter(Objects::nonNull)
-                    .map(this::normalizeSkillName)
-                    .filter(value -> !value.isBlank())
-                    .forEach(extractedSkills::add);
+            profileSignals.addAll(careerSignalService.canonicalizeSkills(request.getSkillNames()));
         }
 
         if (resume != null && !resume.isEmpty()) {
-            extractedSkills.addAll(extractSkillsFromResume(resume));
+            profileSignals.addAll(extractSkillsFromResume(resume));
         }
 
-        profile.setExtractedResumeSkills(String.join(", ", extractedSkills));
-        ReadinessAssessment assessment = assessReadiness(request, extractedSkills);
+        profile.setExtractedResumeSkills(String.join(", ", profileSignals));
+        ReadinessAssessment assessment = assessReadiness(profileSignals, request.getInterests(), request.getCgpa());
         profile.setPmReadinessScore(assessment.overallScore());
-        profile.setPmReadinessSummary(buildPmReadinessSummary(assessment.overallScore(), extractedSkills));
         profile.setPmReadinessBreakdown(assessment.breakdown());
+        profile.setPmReadinessSummary(buildPmReadinessSummary(
+                assessment.overallScore(),
+                assessment.categoryScores(),
+                profileSignals
+        ));
     }
 
     private Set<String> extractSkillsFromResume(MultipartFile resume) {
@@ -253,243 +221,94 @@ public class StudentProfileService {
             content = fileName;
         }
 
-        String normalized = normalizeForSearch(content);
-        return allKnownSkills().stream()
-                .filter(skill -> containsSkill(normalized, skill))
-                .collect(Collectors.toCollection(LinkedHashSet::new));
+        return careerSignalService.extractKnownSkillsFromText(content);
     }
 
-    private ReadinessAssessment assessReadiness(StudentProfileRequest request, Set<String> skills) {
-        Set<String> profileSignals = detectSignals(skills, request.getInterests());
-        int coding = categoryScore(profileSignals, CODING_LANGUAGE_SIGNALS, 5);
-        int communication = categoryScore(profileSignals, COMMUNICATION_SIGNALS, 5);
-        int analytics = categoryScore(profileSignals, ANALYTICS_SIGNALS, 5);
-        int development = categoryScore(profileSignals, mergeSets(DEVELOPMENT_SIGNALS, DEVOPS_SIGNALS, TECHNICAL_SIGNALS), 8);
-        int testing = categoryScore(profileSignals, TESTING_SIGNALS, 4);
-        int management = categoryScore(profileSignals, MANAGEMENT_SIGNALS, 5);
-        int cgpa = scoreCgpaForReadiness(request.getCgpa());
+    private ReadinessAssessment assessReadiness(Set<String> baseSkills, String interests, Double cgpa) {
+        Set<String> detectedSignals = careerSignalService.buildProfileSignals(baseSkills, interests, String.join(", ", baseSkills));
 
-        int overall = Math.min(100, Math.max(0, (int) Math.round(
-                coding * 0.16
-                        + communication * 0.15
-                        + analytics * 0.16
-                        + development * 0.20
-                        + testing * 0.10
-                        + management * 0.11
-                        + cgpa * 0.12
-        )));
+        Map<String, Integer> categoryScores = new LinkedHashMap<>();
+        categoryScores.put("Coding languages", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.codingSignals(), 5));
+        categoryScores.put("Communication", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.communicationSignals(), 5));
+        categoryScores.put("Analytical skills", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.analyticsSignals(), 5));
+        categoryScores.put("Project development and scaling", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.developmentSignals(), 7));
+        categoryScores.put("Testing", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.testingSignals(), 4));
+        categoryScores.put("Management skills", careerSignalService.scoreCategory(
+                detectedSignals, careerSignalService.managementSignals(), 6));
+        categoryScores.put("CGPA", scoreCgpaForReadiness(cgpa));
 
-        String breakdown = String.join("|",
-                "Coding languages:" + coding,
-                "Communication:" + communication,
-                "Analytical skills:" + analytics,
-                "Project development and scaling:" + development,
-                "Testing:" + testing,
-                "Management skills:" + management,
-                "CGPA:" + cgpa
-        );
-        return new ReadinessAssessment(overall, breakdown);
+        double weighted = categoryScores.get("Coding languages") * 0.14
+                + categoryScores.get("Communication") * 0.14
+                + categoryScores.get("Analytical skills") * 0.18
+                + categoryScores.get("Project development and scaling") * 0.20
+                + categoryScores.get("Testing") * 0.08
+                + categoryScores.get("Management skills") * 0.14
+                + categoryScores.get("CGPA") * 0.12;
+
+        long strongCategories = categoryScores.entrySet().stream()
+                .filter(entry -> !"CGPA".equals(entry.getKey()) && entry.getValue() >= 60)
+                .count();
+        int balanceBonus = strongCategories >= 4 ? 4 : strongCategories >= 3 ? 2 : 0;
+        int overall = Math.min(100, Math.max(0, (int) Math.round(weighted + balanceBonus)));
+
+        String breakdown = categoryScores.entrySet().stream()
+                .map(entry -> entry.getKey() + ":" + entry.getValue())
+                .collect(Collectors.joining("|"));
+
+        return new ReadinessAssessment(overall, breakdown, categoryScores);
     }
 
-    private String buildPmReadinessSummary(int score, Set<String> skills) {
-        Set<String> readinessSignals = skills.stream()
-                .filter(skill -> containsAnySkill(CODING_LANGUAGE_SIGNALS, skill)
-                        || containsAnySkill(DEVELOPMENT_SIGNALS, skill)
-                        || containsAnySkill(DEVOPS_SIGNALS, skill)
-                        || containsAnySkill(TECHNICAL_SIGNALS, skill)
-                        || containsAnySkill(ANALYTICS_SIGNALS, skill)
-                        || containsAnySkill(COMMUNICATION_SIGNALS, skill)
-                        || containsAnySkill(TESTING_SIGNALS, skill)
-                        || containsAnySkill(MANAGEMENT_SIGNALS, skill))
-                .collect(Collectors.toCollection(LinkedHashSet::new));
+    private String buildPmReadinessSummary(int overallScore, Map<String, Integer> categoryScores, Set<String> detectedSignals) {
+        String level = overallScore >= 85 ? "Industry-ready PM internship profile"
+                : overallScore >= 70 ? "Strong PM internship readiness profile"
+                : overallScore >= 55 ? "Developing PM internship readiness profile"
+                : "Early PM internship readiness profile";
 
-        String level = score >= 85 ? "Industry-ready profile"
-                : score >= 70 ? "Strong readiness profile"
-                : score >= 55 ? "Developing readiness profile"
-                : "Early readiness profile";
-        String signalSummary = readinessSignals.isEmpty()
-                ? "No category evidence detected yet"
-                : "Detected evidence: " + readinessSignals.stream().limit(10).collect(Collectors.joining(", "));
-        String nextStep = score < 70
-                ? " Improve the lower sections: coding, communication, analytics, project development/scaling, testing, management skills, and CGPA."
-                : " Keep strengthening real project outcomes, testing, deployment, communication, and analytics.";
-        return level + ". " + signalSummary + ". " + nextStep;
-    }
+        List<Map.Entry<String, Integer>> ranked = categoryScores.entrySet().stream()
+                .filter(entry -> !"CGPA".equals(entry.getKey()))
+                .sorted(Map.Entry.<String, Integer>comparingByValue().reversed())
+                .toList();
 
-    private String safeText(String value) {
-        return value == null ? "" : value;
-    }
+        String strengths = ranked.stream()
+                .limit(2)
+                .map(entry -> entry.getKey() + " (" + entry.getValue() + "%)")
+                .collect(Collectors.joining(", "));
+        String improvements = ranked.stream()
+                .sorted(Map.Entry.comparingByValue())
+                .limit(2)
+                .map(entry -> entry.getKey() + " (" + entry.getValue() + "%)")
+                .collect(Collectors.joining(", "));
+        String evidence = detectedSignals.stream()
+                .limit(10)
+                .collect(Collectors.joining(", "));
 
-    private Set<String> allKnownSkills() {
-        Set<String> skills = new LinkedHashSet<>();
-        skills.addAll(ANALYTICS_SIGNALS);
-        skills.addAll(COMMUNICATION_SIGNALS);
-        skills.addAll(MANAGEMENT_SIGNALS);
-        skills.addAll(CODING_LANGUAGE_SIGNALS);
-        skills.addAll(DEVELOPMENT_SIGNALS);
-        skills.addAll(DEVOPS_SIGNALS);
-        skills.addAll(TECHNICAL_SIGNALS);
-        skills.addAll(TESTING_SIGNALS);
-        return skills;
-    }
-
-    private Set<String> detectSignals(Set<String> skills, String interests) {
-        Set<String> detected = new LinkedHashSet<>(skills);
-        String searchable = normalizeForSearch(String.join(" ", skills) + " " + safeText(interests));
-        allKnownSkills().stream()
-                .filter(skill -> containsSkill(searchable, skill))
-                .forEach(detected::add);
-        return detected;
-    }
-
-    private boolean containsSkill(String searchableText, String skill) {
-        String normalizedSkill = normalizeForSearch(skill);
-        return searchableText.matches(".*\\b" + java.util.regex.Pattern.quote(normalizedSkill) + "\\b.*");
-    }
-
-    private boolean containsAnySkill(Set<String> skillSet, String value) {
-        String normalized = normalizeForSearch(value);
-        return skillSet.stream().anyMatch(skill -> normalizeForSearch(skill).equals(normalized));
-    }
-
-    private int countOverlap(Set<String> detected, Set<String> target) {
-        int count = 0;
-        for (String value : detected) {
-            if (containsAnySkill(target, value)) {
-                count++;
-            }
-        }
-        return count;
-    }
-
-    private int categoryScore(Set<String> detected, Set<String> target, int strongCount) {
-        int matches = countOverlap(detected, target);
-        if (matches == 0) {
-            return 20;
-        }
-        return Math.min(100, 35 + (int) Math.round((matches * 65.0) / strongCount));
-    }
-
-    @SafeVarargs
-    private Set<String> mergeSets(Set<String>... groups) {
-        Set<String> merged = new LinkedHashSet<>();
-        for (Set<String> group : groups) {
-            merged.addAll(group);
-        }
-        return merged;
-    }
-
-    private int clampScore(Integer value, int fallback) {
-        int score = value == null ? fallback : value;
-        return Math.min(100, Math.max(0, score));
-    }
-
-    private Integer firstNonNull(Integer primary, Integer fallback) {
-        return primary != null ? primary : fallback;
+        return level
+                + ". Strongest sections: " + (strengths.isBlank() ? "not enough evidence yet" : strengths)
+                + ". Improve next: " + (improvements.isBlank() ? "add stronger profile evidence" : improvements)
+                + ". Signals detected from your profile/resume: "
+                + (evidence.isBlank() ? "none yet." : evidence + ".");
     }
 
     private int scoreCgpaForReadiness(Double cgpa) {
-        if (cgpa == null) return 50;
+        if (cgpa == null) return 45;
         if (cgpa >= 9.0) return 95;
-        if (cgpa >= 8.0) return 85;
-        if (cgpa >= 7.0) return 72;
-        if (cgpa >= 6.0) return 60;
-        return 45;
+        if (cgpa >= 8.5) return 88;
+        if (cgpa >= 8.0) return 82;
+        if (cgpa >= 7.5) return 74;
+        if (cgpa >= 7.0) return 66;
+        if (cgpa >= 6.0) return 56;
+        return 42;
     }
 
-    private record ReadinessAssessment(int overallScore, String breakdown) {}
-
-    private String normalizeSkillName(String value) {
-        String compact = normalizeForSearch(value);
-        String alias = SKILL_ALIASES.get(compact);
-        if (alias != null) {
-            return alias;
-        }
-        return Arrays.stream(compact.split("\\s+"))
-                .filter(token -> !token.isBlank())
-                .map(token -> token.length() <= 3 ? token.toUpperCase(Locale.ENGLISH)
-                        : token.substring(0, 1).toUpperCase(Locale.ENGLISH) + token.substring(1))
-                .collect(Collectors.joining(" "));
-    }
-
-    private String normalizeForSearch(String value) {
-        return safeText(value)
-                .toLowerCase(Locale.ENGLISH)
-                .replace("+", " plus ")
-                .replaceAll("[^a-z0-9#./]+", " ")
-                .replaceAll("\\s+", " ")
-                .trim();
-    }
-
-    private static Map<String, String> buildSkillAliases() {
-        Map<String, String> aliases = new LinkedHashMap<>();
-        aliases.put("springboot", "Spring Boot");
-        aliases.put("spring", "Spring Boot");
-        aliases.put("reactjs", "React");
-        aliases.put("react.js", "React");
-        aliases.put("expressjs", "Express.js");
-        aliases.put("express.js", "Express.js");
-        aliases.put("nodejs", "Node.js");
-        aliases.put("node.js", "Node.js");
-        aliases.put("js", "JavaScript");
-        aliases.put("ts", "TypeScript");
-        aliases.put("javascript", "JavaScript");
-        aliases.put("typescript", "TypeScript");
-        aliases.put("mysql", "MySQL");
-        aliases.put("postgres", "PostgreSQL");
-        aliases.put("postgresql", "PostgreSQL");
-        aliases.put("mongodb", "MongoDB");
-        aliases.put("mongo", "MongoDB");
-        aliases.put("mern", "MERN");
-        aliases.put("fullstack", "Full Stack");
-        aliases.put("full stack", "Full Stack");
-        aliases.put("backend", "Backend");
-        aliases.put("frontend", "Frontend");
-        aliases.put("system design", "System Design");
-        aliases.put("scaling", "Scalability");
-        aliases.put("scalability", "Scalability");
-        aliases.put("sql", "SQL");
-        aliases.put("c", "C");
-        aliases.put("c plus plus", "C++");
-        aliases.put("cpp", "C++");
-        aliases.put("c++", "C++");
-        aliases.put("c sharp", "C#");
-        aliases.put("c#", "C#");
-        aliases.put("ai", "AI");
-        aliases.put("ml", "Machine Learning");
-        aliases.put("django", "Django");
-        aliases.put("djnago", "Django");
-        aliases.put("flutter", "Flutter");
-        aliases.put("devops", "DevOps");
-        aliases.put("ci cd", "CI/CD");
-        aliases.put("ci/cd", "CI/CD");
-        aliases.put("cicd", "CI/CD");
-        aliases.put("aws", "AWS");
-        aliases.put("gcp", "GCP");
-        aliases.put("qa", "QA");
-        aliases.put("unit testing", "Unit Testing");
-        aliases.put("integration testing", "Integration Testing");
-        aliases.put("manual testing", "Manual Testing");
-        aliases.put("automation testing", "Automation Testing");
-        aliases.put("test cases", "Test Cases");
-        aliases.put("debugging", "Debugging");
-        aliases.put("pm", "Product Management");
-        aliases.put("product thinking", "Product Management");
-        aliases.put("roadmap", "Product Roadmap");
-        aliases.put("roadmapping", "Roadmapping");
-        aliases.put("ab testing", "A/B Testing");
-        aliases.put("a/b testing", "A/B Testing");
-        aliases.put("business analyst", "Business Analysis");
-        aliases.put("business analysis", "Business Analysis");
-        aliases.put("data analysis", "Data Analysis");
-        aliases.put("stakeholder", "Stakeholder Management");
-        aliases.put("stakeholder management", "Stakeholder Management");
-        aliases.put("user research", "User Research");
-        aliases.put("market research", "Market Research");
-        aliases.put("figma", "Figma");
-        aliases.put("jira", "Jira");
-        aliases.put("agile", "Agile");
-        aliases.put("scrum", "Scrum");
-        return aliases;
+    private record ReadinessAssessment(
+            int overallScore,
+            String breakdown,
+            Map<String, Integer> categoryScores
+    ) {
     }
 }

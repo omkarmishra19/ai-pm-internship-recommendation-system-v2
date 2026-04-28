@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useAuth } from '../auth.jsx';
-import { getAdminStudentProfiles, getAdminInternships, createSampleInternships } from '../api.js';
+import { getAdminStudentProfiles, getAdminInternships, createSampleInternships, seedTulipInternships } from '../api.js';
 import FormMessage from '../components/FormMessage.jsx';
 
 function AdminDashboardPage() {
@@ -9,6 +9,8 @@ function AdminDashboardPage() {
   const [internships, setInternships] = useState([]);
   const [loading, setLoading] = useState(false);
   const [creatingData, setCreatingData] = useState(false);
+  const [seedingTulip, setSeedingTulip] = useState(false);
+  const [tulipMessage, setTulipMessage] = useState('');
   const [error, setError] = useState('');
   const [activeTab, setActiveTab] = useState('profiles');
   const [selectedInternship, setSelectedInternship] = useState(null);
@@ -38,6 +40,20 @@ function AdminDashboardPage() {
       setError(err.message);
     } finally {
       setLoading(false);
+    }
+  }
+
+  async function handleSeedTulip() {
+    setSeedingTulip(true);
+    setTulipMessage('');
+    try {
+      const result = await seedTulipInternships(auth.token);
+      setTulipMessage(result.message || 'Done.');
+      await loadAdminData();
+    } catch (err) {
+      setTulipMessage('Failed: ' + err.message);
+    } finally {
+      setSeedingTulip(false);
     }
   }
 
@@ -272,7 +288,7 @@ function AdminDashboardPage() {
         </div>
       </div>
 
-      <div className="flex gap-3 mt-6">
+      <div className="flex flex-wrap gap-3 mt-6">
         <button
           onClick={loadAdminData}
           disabled={loading}
@@ -280,6 +296,16 @@ function AdminDashboardPage() {
         >
           {loading ? 'Fetching Analytics...' : '🔄 Refresh Data & Sync UI'}
         </button>
+        <button
+          onClick={handleSeedTulip}
+          disabled={seedingTulip}
+          className="secondary-button !py-4 !px-8 text-xs font-black uppercase tracking-widest"
+        >
+          {seedingTulip ? 'Seeding...' : 'Seed Full Verified Dataset'}
+        </button>
+        {tulipMessage && (
+          <p className="w-full text-xs font-bold text-emerald-600 dark:text-emerald-400 mt-1">{tulipMessage}</p>
+        )}
       </div>
 
       {selectedInternship && (

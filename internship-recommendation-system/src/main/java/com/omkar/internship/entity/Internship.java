@@ -19,6 +19,7 @@ public class Internship {
 
     private String title;
 
+    @Column(columnDefinition = "TEXT")
     private String description;
 
     private int stipend;

@@ -1,0 +1,933 @@
+datasetId,title,organizationName,city,state,stipend,jobType,duration,openings,originalDeadline,track
+0,IT & E-GOVERNANCE,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,1,12-11-2023,digital
+1,WATER AND USED WATER TREATMENT,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,6,12-11-2023,livelihood
+2,MUNICIPAL FINANCE,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,1,12-11-2023,finance
+3,CAPACITY BUILDING AND URBAN REFORMS,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,7 Months,1,12-11-2023,planning
+4,IT & E-GOVERNANCE INTERNS IN MSEVA PROJECT OF PMIDC,Punjab Municipal Infrastructure Development Company,Chandigarh,Punjab,12000,Full Time,6 Months,2,13-01-2024,digital
+5,CAPACITY BUILDING INTERN REQUIRED AT CHANDIGARH,Punjab Municipal Infrastructure Development Company,Chandigarh,Punjab,12000,Full Time,6 Months,1,18-02-2024,capacity
+6,ENVIRONMENTAL ASSISTANT INTERN,Punjab Municipal Infrastructure Development Company,Chandigarh,Punjab,12000,Full Time,6 Months,1,28-02-2024,livelihood
+7,MUNICIPAL FINANCE,Kannur Municipal Corporation,Kannur,Kerala,10000,Full Time,6 Months,1,09-03-2024,finance
+8,REJUVENATION & RENOVATION OF POND PROJECTSS UNDER AMRUT SCHEME,Chas Municipal Corporation,Bokaro,Jharkhand,0,Full Time,8 Weeks,2,28-06-2024,livelihood
+9,FINANCE INTERN,Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,12-07-2024,finance
+10,CIVIL ENGINEER (INTERN),Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,25-01-2025,livelihood
+11,"URBAN PLANNING, PROVISION OF URBAN AMENITIES, FACILITIES AND REFORMS",Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,30-07-2024,planning
+12,INTERNSHIP UNDER TULIP SCHEME IN AMRUT CELL,Punjab Municipal Infrastructure Development Company,Chandigarh,Punjab,12000,Full Time,6 Months,1,28-06-2024,livelihood
+13,WATER AND WASTE WATER,Kozhikode Municipal Corporation,Calicut,Kerala,10000,Full Time,12 Months,1,07-09-2024,livelihood
+14,URBAN PLANNING (INTERN),Kozhikode Municipal Corporation,Calicut,Kerala,10000,Full Time,12 Months,1,07-09-2024,planning
+15,MUNICIPAL FINANCE,Kozhikode Municipal Corporation,Calicut,Kerala,10000,Full Time,12 Months,1,07-09-2024,finance
+16,MUNICIPAL FINANCE,Guruvayur Municipality,Guruvayur,Kerala,10000,Full Time,6 Months,1,03-08-2024,finance
+17,WATER AND WASTE WATER,Guruvayur Municipality,Guruvayur,Kerala,10000,Full Time,6 Months,2,03-08-2024,livelihood
+18,WATER AND WASTE WATER TREATMENT,Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,06-08-2024,livelihood
+19,FINANCE INTERN,Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,12-08-2024,finance
+20,CIVIL ENGINEER (INTERN),Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,12-08-2024,livelihood
+21,WATER AND WASTE WATER TREATMENT,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,6,30-09-2024,livelihood
+22,IT AND E-GOVERNANCE,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,2,31-08-2024,digital
+23,CAPACITY BUILDING AND URBAN REFORMS,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,1,30-09-2024,planning
+24,MUNICIPAL FINANCE,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,1,30-09-2024,finance
+25,CIVIL ENGINEER (INTERN),MUNCIPAL COUNCIL SUNDERNAGAR,Sundernagar,Himachal Pradesh,10000,Full Time,12 Months,2,13-10-2024,livelihood
+26,"URBAN PLANNING, PROVISION OF URBAN AMENITIES, FACILITIES AND REFORMS",Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,31-10-2024,planning
+27,URBAN PLANNER (INTERN),Guruvayur Municipality,Guruvayur,Kerala,10000,Full Time,12 Months,1,03-12-2024,planning
+28,WATER AND WASTE WATER TREATMENT,Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,2,27-12-2024,livelihood
+29,WATER AND WASTE WATER,Kollam Municipal Corporation,Kollam,Kerala,10000,Full Time,12 Months,2,15-02-2025,livelihood
+30,E-GOVERNANCE INTERNS IN MSEVA PROJECT OF PMIDC,Punjab Municipal Infrastructure Development Company,Chandigarh,Punjab,12000,Full Time,6 Months,2,18-02-2025,digital
+31,CIVIL ENGINEER (INTERN),Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,25-01-2025,livelihood
+32,MUNICIPAL FINANCE,Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,19-02-2025,finance
+33,"URBAN PLANNING, PROVISION OF URBAN AMENITIES, FACILITIES AND REFORMS",Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,21-03-2025,planning
+34,WATER AND WASTE WATER TREATMENT,Alappuzha Municipality,Alappuzha,Kerala,10000,Full Time,6 Months,1,21-03-2025,livelihood
+35,WATER AND WASTE WATER,Kannur Municipal Corporation,Kannur,Kerala,10000,Full Time,12 Months,1,03-06-2025,livelihood
+36,URBAN PLANNING (INTERN),Kannur Municipal Corporation,Kannur,Kerala,10000,Full Time,12 Months,1,03-06-2025,planning
+37,WATER AND WASTEWATER TREATMENT,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,4,14-07-2025,livelihood
+38,IT AND E-GOVERNANCE,"State Mission Management Unit, AMRUT Kerala",Thiruvananthapuram,Kerala,10000,Full Time,6 Months,1,16-06-2025,digital
+39,ODISHA URBAN ACADEMY,Housing and Urban development Department Odisha,Bhubaneswar,Odisha,15000,Full Time,12 Months,1,24-06-2025,livelihood
+40,WATER AND WASTE WATER,Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,2,10-07-2025,livelihood
+41,FINANCE INTERN,Thrissur Municipal Corporation,Thrissur,Kerala,10000,Full Time,6 Months,1,10-07-2025,finance
+42,WATER AND WASTE WATER,Guruvayur Municipality,Guruvayur,Kerala,10000,Full Time,6 Months,2,12-07-2025,livelihood
+43,DAY-NULM WEBSITE DESIGN WITH INTERACTIVE DASHBOARD & MOBILE APPLICATION DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,60,17-07-2023,digital
+44,DAYNULM- MOBILE APPLICATION ANDROID DEVELOPER,DAY NULM,New Delhi,Delhi,0,Part Time,2 Months,50,10-04-2023,digital
+45,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,50,02-08-2023,livelihood
+46,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,50,19-07-2023,digital
+47,ANALYSIS OF BEST PRACTICES OF URBAN POVERTY ALLEVATION AND ANLYSING THE FEASIBILITY OF THEIR IMPLEMENTATION,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,50,10-04-2023,research
+48,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,Urban Development and Housing Department,Nabinagar,Bihar,0,Full Time,2 Months,2,24-04-2023,digital
+49,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,NAGAR PANCHAYAT ETAPALLI,Etapalli,Maharashtra,10000,Full Time,6 Months,1,10-06-2023,digital
+50,SUSTAINABLE AND HOLISTIC DEVELOPMENT OF CITY LIVELIHOOD CENTE,Deendayal Antyodaya Yojna National Urban Livelihood Mission Goalpara MB Assam,Goalpara,Assam,0,Full Time,1 Months,3,15-08-2024,livelihood
+51,SOCIAL WORK INTERN,Nagar Palika Parishad Bijapur,Bijapur,Chhattisgarh,0,Full Time,8 Weeks,3,15-09-2024,livelihood
+52,ENTREPRENEURSHIP DEVELOPMENT INTERN,DAY NULM CMMU BONGAIGAON,Bongaigaon,Assam,0,Full Time,8 Weeks,1,31-05-2023,entrepreneurship
+53,SOCIAL MOBILIZER,CITY MISSION MANAGEMENT UNIT DAY NULM JORHAT,Jorhat,Assam,0,Full Time,6 Months,2,09-02-2024,livelihood
+54,SOCIAL MEDIA EXPERT,CITY MISSION MANAGEMENT UNIT DAY NULM JORHAT,Jorhat,Assam,0,Full Time,8 Weeks,1,31-07-2023,social-media
+55,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,25-05-2023,finance
+56,CITY LIVELIHOOD CENTRE OF DAY-NULM AND DESIGNING VENDING ZONE,DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,25-05-2023,livelihood
+57,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCT THROUGH ECOMMERCE,DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,25-05-2023,ecommerce
+58,SOCIAL DEVELOPMENT OFFICER,NULM,Golaghat,Assam,0,Full Time,3 Months,5,25-05-2023,livelihood
+59,SOCIAL MOBILIZER,DAY NULM TEOK ULB,Jorhat,Assam,0,Full Time,2 Months,2,31-07-2023,livelihood
+60,"MASS COMMUNICATION AND SOCIAL MEDIA, ON-BOARDING OF SHGS PRODUCT THROUGH E-COMMERCE PLATFORM",DAY NULM GOSSAIGAON ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,1,14-08-2023,ecommerce
+61,SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE,DAY NULM GOSSAIGAON ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,25-05-2023,finance
+62,DAY NULM SOCIAL MEDIA HANDLE DEVELOPMENT INTERN,Deendayal Antyodaya Yojna National Urban Livelihood Mission Goalpara MB Assam,Goalpara,Assam,0,Full Time,4 Weeks,2,15-08-2024,social-media
+63,BRANDING AND MARKETING EXPERT,DAY NULM TEOK ULB,Jorhat,Assam,0,Full Time,2 Months,1,15-06-2023,marketing
+64,SOCIAL MEDIA EXPERT,DAY NULM TEOK ULB,Jorhat,Assam,0,Full Time,8 Weeks,1,15-06-2023,social-media
+65,SOCIAL MOBILIZER,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,2,31-10-2023,livelihood
+66,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,CMMU KAJALGAON DAY NULM,Chirang,Assam,0,Full Time,02 Months,2,30-11-2023,livelihood
+67,SOCIAL MOBILISER,NULM,Karimganj,Assam,0,Full Time,12 Weeks,2,31-07-2023,livelihood
+68,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCT THROUGH ECOMMERCE,CMMU KAJALGAON DAY NULM,Chirang,Assam,0,Full Time,2 Months,2,30-11-2023,ecommerce
+69,ENTERPRISE DEVELOPMENT OF URBAN POOR,CMMU KAJALGAON DAY NULM,Chirang,Assam,0,Full Time,2 Months,2,30-11-2023,entrepreneurship
+70,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCT THROUGH ECOMMERCE,Bijni ULB DAY NULM,Bijni,Assam,0,Full Time,2 Months,1,30-11-2023,ecommerce
+71,FINANCIAL INCLUSION OF URBAN POOR - INDIVIDUAL AND SHG,Bijni ULB DAY NULM,Bijni,Assam,0,Full Time,2 Months,1,30-11-2023,livelihood
+72,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,1,13-09-2023,entrepreneurship
+73,URBAN WOMEN EMPOWERMENT,CITY MISSION MANAGEMENT UNIT DAY NULM TINSUKIA,Tinsukia,Assam,0,Full Time,8 Weeks,5,31-08-2023,livelihood
+74,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION AND ENTERPRISE DEVELOPMENT,Bijni ULB DAY NULM,Bijni,Assam,0,Full Time,2 Months,2,30-11-2023,entrepreneurship
+76,SOCIAL MOBILIZER,DAY NULM TITABAR ULB,Jorhat,Assam,0,Full Time,2 Months,2,15-09-2023,livelihood
+77,BRANDING AND MARKETING EXPERT,CITY MISSION MANAGEMENT UNIT DAY NULM JORHAT,Jorhat,Assam,0,Full Time,2 Months,1,31-07-2023,marketing
+78,SOCIAL MEDIA INTERN,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,1,15-06-2023,social-media
+79,SOCIAL WORK INTERN,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,2,15-06-2023,livelihood
+80,SOCIAL MOBILIZER,DAY NULM MARIANI,Mariani,Assam,0,Full Time,2 Months,2,20-11-2023,livelihood
+81,SKILL AND CAPACITY DEVELOPMENT INTERNSHIP,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,3,15-06-2023,capacity
+82,SOCIAL MOBILIZER,Ha ong Municipal Board,Hal ong,Assam,0,Full Time,2 Months,5,20-08-2023,livelihood
+83,URBAN WOMEN EMPOWERMENT,City Mission Management Unit Diphu DAY NULM,Karbi Anglong,Assam,0,Full Time,8 Weeks,5,31-08-2023,livelihood
+84,NULM INTERN,Silpathar,Dhemaji,Assam,0,Full Time,8 Weeks,5,27-06-2023,livelihood
+85,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",DAY NULM GOSSAIGAON ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,27-05-2023,entrepreneurship
+86,INTERN FOR SELF EMPLOYMENT PROGRAM,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,2,23-05-2023,livelihood
+87,E-COMMERCE PLATFORM DEVELOPER INTERN,DAY NULM CMMU BONGAIGAON,Bongaigaon,Assam,0,Full Time,8 Weeks,1,08-06-2023,ecommerce
+88,SHG- CAPACITY BUILDING INTERN,DAY NULM CMMU BONGAIGAON,Bongaigaon,Assam,0,Full Time,8 Weeks,2,14-06-2023,capacity
+89,SOCIAL MOBILIZER,DAY NULM CMMU BONGAIGAON,Bongaigaon,Assam,0,Full Time,8 Weeks,1,14-06-2023,livelihood
+90,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",DHUBRI MUNICIPAL BOARD DHUBRI ASSAM,Dhubri,Assam,0,Full Time,6 Months,5,30-08-2023,entrepreneurship
+91,DAY-NULM,ASULMS NAGAON,Nagaon,Assam,0,Full Time,3 Months,2,27-05-2023,livelihood
+92,FINANCIAL INCLUSION OF URBAN POOR - INDIVIDUAL AND SHG,ASULMS NAGAON,Nagaon,Assam,0,Full Time,3 Months,2,27-05-2023,livelihood
+93,SOCIAL MOBILIZER,DAY NULm City Mission Management Unit Abhayapuri,Abhayapuri,Assam,0,Full Time,8 Weeks,2,20-06-2023,livelihood
+94,SHG- CAPACITY BUILDING INTERN,ASULMS NAGAON,Nagaon,Assam,0,Part Time,3 Months,1,27-05-2023,capacity
+95,SHG- CAPACITY BUILDING INTERN,HOJAI MUNICIPAL BOARD (NULM),Hojai,Assam,0,Full Time,3 Months,2,31-07-2023,capacity
+96,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),HOJAI MUNICIPAL BOARD (NULM),Hojai,Assam,0,Full Time,3 Months,1,31-07-2023,finance
+98,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",City Project Management Unit NULM Sivasagar,Sivasagar,Assam,0,Full Time,8 Weeks,1,31-07-2023,finance
+99,"MASS COMMUNICATION AND SOCIAL MEDIA, ON-BOARDING OF SHGS PRODUCT THROUGH E-COMMERCE PLATFORM",City Project Management Unit NULM Sivasagar,Sivasagar,Assam,0,Full Time,8 Weeks,2,07-08-2023,ecommerce
+100,URBAN WOMEN EMPOWERMENT,City Mission Management Unit Bokajan DAY NULM,Bokajan,Assam,0,Full Time,8 Weeks,5,15-06-2023,livelihood
+103,"INTERN FOR URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR","CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,3 Months,4,30-06-2023,entrepreneurship
+105,SUPPORT TO IMPROVEMENT OF URBAN LIVELIHOODS,NULM,Cachar,Assam,0,Full Time,3 Months,15,30-11-2024,livelihood
+106,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",CMMU NULM Nazira MB,Sivasagar,Assam,0,Full Time,3 Months,1,18-08-2023,finance
+107,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",CMMU Simaluguri MB,Sivasagar,Assam,0,Full Time,3 Months,1,23-06-2023,finance
+108,"MASS COMMUNICATION AND SOCIAL MEDIA, ON-BOARDING OF SHGS PRODUCT THROUGH E-COMMERCE PLATFORM",CMMU NULM Nazira MB,Sivasagar,Assam,0,Full Time,3 Months,1,31-07-2023,ecommerce
+110,ULB INTERSHIP,ASULMS DAY NULM SONAI MUNICIPAL BOARD,Cachar,Assam,0,Full Time,3 Months,5,15-06-2023,livelihood
+111,ULB INTERSHIP,ASSAM STATE URBAN LIVELIHOOD MISSION SOCIETY DAY NULM,Cachar,Assam,0,Full Time,3 Months,5,16-06-2023,livelihood
+112,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",NULM,Karimganj,Assam,0,Full Time,3 Months,1,31-07-2023,finance
+113,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCT THROUGH ECOMMERCE,NULM,Karimganj,Assam,0,Full Time,3 Months,1,31-07-2023,ecommerce
+115,"MASS COMMUNICATION AND SOCIAL MEDIA, ON-BOARDING OF SHGS PRODUCT THROUGH E-COMMERCE PLATFORM",CMMU Simaluguri MB,Sivasagar,Assam,0,Full Time,3 Months,1,23-06-2023,ecommerce
+116,SOCIAL MEDIA EXPERT,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,2,31-07-2023,social-media
+117,COMMUNITY RESOURCE PERSON,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,3 Months,3,31-08-2023,livelihood
+119,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, MASS COMMUNICATION AND SOCIAL MEDIA",CMMU NULM DEMOW MB,Sibsagar,Assam,0,Full Time,3 Months,1,24-06-2023,finance
+120,NULM INTERN,Nalbari Municipal Board,Nalbari,Assam,0,Full Time,12 Weeks,5,31-05-2023,livelihood
+121,INTERN FOR LIVELIHOOD AND SOCIAL ENTREPRENEURSHIP,Mangaldai Municipal Board,Mangaldoi,Assam,0,Full Time,2 Months,2,07-06-2024,entrepreneurship
+122,INTERN FOR COMMUNICATION AND PUBLIC RELATION,Mangaldai Municipal Board,Mangaldoi,Assam,0,Full Time,6 MONTHS,1,04-10-2024,communication
+123,SOCIAL MOBILIZER,Umrongso Municipal Board,Dima Hasao,Assam,0,Full Time,2 Months,2,22-06-2023,livelihood
+124,SOCIAL MOBILIZER,MAHUR MUNICIPAL BOARD,Dima Hasao,Assam,0,Full Time,2 Months,2,23-06-2023,livelihood
+125,INTERN FOR SWACH BHARAT MISSION 2.0,Mangaldai Municipal Board,Mangaldoi,Assam,0,Full Time,2 Months,2,24-05-2024,digital
+126,INTERN FOR SOCIAL MOBILIZER,Mangaldai Municipal Board,Mangaldoi,Assam,0,Full Time,3 Months,1,15-08-2023,livelihood
+128,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",MORAN MUNICIPAL BOARD,Charaideo,Assam,0,Full Time,3 Months,1,23-06-2023,finance
+129,"MASS COMMUNICATION AND SOCIAL MEDIA, ON-BOARDING OF SHGS PRODUCT THROUGH E-COMMERCE PLATFORM",MORAN MUNICIPAL BOARD,Charaideo,Assam,0,Full Time,3 Months,1,23-06-2023,ecommerce
+130,DATA ENTRY OPERATOR,TMC TNARASIPURA,T. Narsipur,Karnataka,5000,Full Time,6 Months,1,07-06-2023,digital
+131,SOCIAL MOBILIZER,Maibang Municipal Board,Maibong,Assam,0,Full Time,2 Months,2,24-06-2023,livelihood
+133,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),DAY NULM GOSSAIGAON ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,15-06-2023,finance
+134,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,1,13-09-2023,finance
+135,CITY LIVELIHOOD CENTRE OF DAY-NULM AND DESIGNING VENDING ZONE,DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,13-09-2023,livelihood
+136,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCTS THROUGH ECOMMERCE,DAY NULM KOKRAJHAR ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,2,13-09-2023,ecommerce
+137,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",DAY NULM GOSSAIGAON ASSAM,Kokrajhar,Assam,0,Full Time,3 Months,1,13-09-2023,entrepreneurship
+138,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+139,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+140,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+141,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+142,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+143,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+144,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+145,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+146,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+147,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+148,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+149,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+150,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+151,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,20-07-2023,capacity
+152,SHG- CAPACITY BUILDING INTERN,"City Mission Management Unit, North Lakhimpur",Lakhimpur,Assam,0,Full Time,12 Weeks,1,08-06-2023,capacity
+153,URBAN WOMEN EMPOWERMENT,City Mission Manangement Unit DAY NULM,West Karbi Anglong,Assam,0,Full Time,8 Weeks,5,16-06-2023,livelihood
+155,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,Lonavala Municipal Council,Pune,Maharashtra,0,Part Time,03 Months,5,29-02-2024,livelihood
+156,URBAN POVERTY,Mango Municipal Corporation,East Singhbhum,Jharkhand,0,Part Time,2 Months,1,05-06-2023,livelihood
+157,"SELF-EMPLOYMENT PROGRAMME VIZ. INDIVIDUAL AND SHG BANK LINKAGE, SHELTER FOR URBAN HOMELESS",Silpathar,Dhemaji,Assam,0,Full Time,8 Weeks,1,27-06-2023,finance
+158,MICRO ENETRPRISE PROMOTION OF WOMEN SELF HELP GROUPS AND FINANCIAL INCLUSION OF SHGS,Municipal Corporation Ambikapur,Ambikapur,Chhattisgarh,3000,Full Time,12 Weeks,2,15-08-2023,livelihood
+159,TRAINING OF SKILL DEVELOPMENT,CHAKRADHARPUR,West Singhbhum,Jharkhand,0,Full Time,2 Months,60,30-06-2023,capacity
+160,SALES EXECUTIVE (CLC),CITY MISSION MANAGEMENT UNIT DAY NULM JORHAT,Jorhat,Assam,0,Full Time,11 Months,1,31-07-2023,livelihood
+163,MARKETING EXPERT,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,2,30-06-2023,marketing
+164,LIVELIHOOD PLANNER,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,2,30-06-2023,planning
+165,FINANCIAL INCLUSION EXPERT,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,1,30-06-2023,livelihood
+166,SOCIAL MEDIA EXPERT,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,1,30-06-2023,social-media
+167,ONLINE TECHNICAL SUPPORT,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,1,30-06-2023,livelihood
+168,SUPPORT TO E-COMMERCE PORTAL,Tripura Urban Livelihoods Mission,Agartala,Tripura,0,Full Time,8 Weeks,1,30-06-2023,digital
+169,INTERN FOR NULM,ASULMS BARPETA,Barpeta,Assam,0,Full Time,2 Months,5,07-08-2023,livelihood
+170,INTERN FOR NULM,ASULMS SARTHEBARI,Barpeta,Assam,0,Full Time,2 Months,2,31-08-2023,livelihood
+171,DAY-NULM,DAY NULM BISWANATH CHARIALI,Biswanath,Assam,0,Part Time,12 Weeks,1,16-06-2023,livelihood
+172,DAY-NULM,DAY NULM BISWANATH CHARIALI,Biswanath,Assam,0,Full Time,12 Weeks,1,17-06-2023,livelihood
+173,DAY-NULM,DAY NULM BISWANATH CHARIALI,Biswanath,Assam,0,Part Time,12 Weeks,1,22-06-2023,livelihood
+174,INTERN FOR NULM,Nagar Panchayat Areraj,Areraj,Bihar,12000,Full Time,8 Weeks,1,26-06-2023,livelihood
+175,DAY-NULM,DAY NULM BISWANATH CHARIALI,Biswanath,Assam,0,Part Time,12 Weeks,1,23-06-2023,livelihood
+176,DAY-NULM,DAY NULM BISWANATH CHARIALI,Biswanath,Assam,0,Part Time,12 Weeks,1,23-06-2023,livelihood
+177,NULM INTERN,Nagar Palik Nigam Rajnandgaon,Rajnandgaon,Chhattisgarh,2500,Full Time,3 Months,1,05-07-2023,livelihood
+178,SOCIAL MOBILIZER,CITY MISSION MANAGEMENT UNIT DAY NULM JORHAT,Jorhat,Assam,0,Full Time,2 Months,2,15-07-2023,livelihood
+179,"INTERN FOR URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR","CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,4,31-10-2023,entrepreneurship
+180,NULM INTERN,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,17,28-02-2025,livelihood
+181,DAY-NULM,TPAINAPUR,Ainapur,Karnataka,0,Full Time,2 Months,1,15-07-2023,livelihood
+182,SOCIAL MEDIA CONTENT CREATOR,DAY NULM TITABAR ULB,Jorhat,Assam,0,Full Time,2 Months,1,10-07-2023,social-media
+183,URBAN WOMEN EMPOWERMENT,ULB DIGBOI DAY NULM,Tinsukia,Assam,0,Full Time,8 Weeks,3,06-08-2023,livelihood
+184,NULM INTERN,MC Bathinda,Bathinda,Punjab,12000,Full Time,2 Months,2,11-07-2023,livelihood
+185,NULM INTERN,Nagar Palik Nigam Rajnandgaon,Rajnandgaon,Chhattisgarh,2500,Full Time,3 Months,1,25-07-2023,livelihood
+186,SHG- CAPACITY BUILDING INTERN,NULM RANGIA,Kamrup,Assam,0,Full Time,2 Months,2,30-09-2023,capacity
+187,DAY-NULM,NULM NORTH GUWAHATI,Kamrup,Assam,0,Full Time,2 Months,5,20-07-2023,livelihood
+188,DATA ENTRY OPERATOR,Bhiwandi Nizampur City Municipal Corporation,Bhiwandi,Maharashtra,9000,Full Time,11 Months,1,31-07-2023,digital
+189,DATA ENTRY OPERATOR,Bhiwandi Nizampur City Municipal Corporation,Bhiwandi,Maharashtra,0,Full Time,3 Months,8,31-07-2023,digital
+190,COMPUTER OPERATOR CUM DATA ENTRY INTERNS,Municipal Council Kamptee,Nagpur,Maharashtra,0,Part Time,6 Months,2,31-07-2023,digital
+191,MASS COMMUNICATIONS & SOCIAL MEDIA AND ONBOARDING OF SHG PRODUCT THROUGH ECOMMERCE,DAYNULMBASUGAON,Chirang,Assam,0,Full Time,2 Months,1,31-01-2024,ecommerce
+192,FINANCIAL INCLUSION OF URBAN POOR - INDIVIDUAL AND SHG,DAYNULMBASUGAON,Chirang,Assam,0,Full Time,2 Months,2,30-11-2023,livelihood
+193,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION AND ENTERPRISE DEVELOPMENT,DAYNULMBASUGAON,Chirang,Assam,0,Full Time,2 Months,2,31-01-2024,entrepreneurship
+194,12000,NAGAR PARISHAD KANTI,Muza arpur,Bihar,12000,Full Time,3 Months,1,31-07-2023,livelihood
+195,NULM INTERN,ASULMS BARPETA,Barpeta,Assam,0,Full Time,8 Weeks,1,01-08-2023,livelihood
+196,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",GAURIPUR MUNICIPAL BOARD DIST :- DHUBRI (ASSAM),Dhubri,Assam,0,Full Time,3 Months,5,31-08-2023,entrepreneurship
+197,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR","BILASIPARA MUNICIPAL BOARD, DIST DHUBRI, ASSAM",Dhubri,Assam,0,Full Time,3 Months,5,31-07-2023,entrepreneurship
+198,DAYNULM INTERN,Daund Municipal Council,Pune,Maharashtra,0,Full Time,52 Weeks,2,10-07-2024,livelihood
+199,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",NULM CHAPAR MUNICIPAL BOARD,Dhubri,Assam,0,Full Time,6 Months,5,15-08-2023,entrepreneurship
+200,PM SVANIDHI INTERNSHIP,NULM CHAPAR MUNICIPAL BOARD,Dhubri,Assam,5000,Full Time,12 Weeks,5,30-07-2023,livelihood
+201,SOCIAL MOBILISER,Mangaldai Municipal Board,Mangaldoi,Assam,0,Full Time,3 Months,2,15-08-2023,livelihood
+202,"URBANU LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",ASULMS Sapatgram Municipal Board,Dhubri,Assam,0,Full Time,3 Months,5,30-07-2023,entrepreneurship
+203,NULM INTERN,ASULMS SORBHOG,Sorbhog,Assam,0,Full Time,8 Weeks,3,31-12-2023,livelihood
+204,NULM INTERN,ASULMS HOWLY,Barpeta,Assam,0,Full Time,8 Weeks,3,30-09-2023,livelihood
+205,COMPUTER OPERATOR CUM DATA ENTRY INTERNS,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,5,25-08-2023,digital
+206,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",Assam State Urban Livelihoods Mission Society Golakganj Municipal Board Dist Dhub2ri8A-s0s7a-2m023 Dhubri Assam Unpaid Immediately 3 Months 5,207 SUPPORT TO E-COMMERCE PORTAL Full Time City Mission Management Unit NULM Hailakandi 28-07-2023 Hailakandi,Assam,0,Full Time,6 Months,2,25-08-2023,entrepreneurship
+208,MARKETING EXPERT,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,2,25-08-2023,marketing
+209,FINANCIAL INCLUSION EXPERT,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,2,25-08-2023,livelihood
+210,URBAN WOMEN EMPOWERMENT,ULB DOOMDOOMA DAY NULM,Tinsukia,Assam,0,Full Time,8 Weeks,3,31-08-2023,livelihood
+211,URBAN WOMEN EMPOWERMENT,ULB CHAPAKHOWA DAY NULM,Tinsukia,Assam,0,Full Time,8 Weeks,3,31-08-2023,livelihood
+212,URBAN WOMEN EMPOWERMENT,ULB MAKUM DAY NULM,Tinsukia,Assam,0,Full Time,8 Weeks,3,31-08-2023,livelihood
+213,SOCIAL MEDIA EXPERT,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,2,31-08-2023,social-media
+214,COMMUNITY RESOURCE PERSON,City Mission Management Unit NULM Hailakandi,Hailakandi,Assam,0,Full Time,6 Months,3,25-08-2023,livelihood
+215,INTERNSHIP PROGRAM AT NAGAR PANCHAYAT MADHOPUR SUSTA,NAGAR PANCHAYAT MADHOPUR SUSTA,Muza arpur,Bihar,12000,Full Time,3 Months,1,08-08-2023,livelihood
+216,SOCIAL MEDIA EXPERT,DAY NULM KHARUPETIA MUNICIPAL BOARD,Darrang,Assam,0,Full Time,Months,2,31-08-2023,social-media
+217,OFFICE ASSISTANT INTERN,NULM,Golaghat,Assam,0,Part Time,2 Months,5,15-08-2023,livelihood
+218,NULM INTERN,"CMMU, Guwahati Municipal Corporation , DAY NULM- Assam",Kamrup Metropolitan,Assam,0,Full Time,2 Months,11,24-11-2023,livelihood
+219,INTERN FOR NULM,DAY NULM CMMU,Tezpur,Assam,2,Part Time,2 Months,3,31-10-2023,livelihood
+220,E COMMERCE PLATFORM/ SOCIAL MEDIA INTERN,Punjab State Livelihood Mission,Chandigarh,Punjab,5000,Full Time,2 Months,1,23-01-2024,ecommerce
+221,DAY NULM- WEBSITE DESIGN AND ANDROID APP DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,20,20-10-2023,digital
+222,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,10,15-10-2023,livelihood
+223,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,5,15-10-2023,digital
+224,DAYNULM INTERN,Municipal Corporation Jalandhar,Jalandhar,Punjab,10000,Full Time,12 Weeks,2,02-11-2023,livelihood
+225,SOCIAL EXPERT,NAGPUR MUNICIPAL CORPORATION NAGPUR,Nagpur,Maharashtra,0,Full Time,6 Months,10,19-11-2023,livelihood
+226,DAYNULM INTERNS,Nashik Muncipal Corporation,Nashik,Maharashtra,0,Full Time,8 Weeks,6,15-11-2023,livelihood
+227,ENGAGEMENT OF INTERNS UNDER DAY-NULM,Municipal Corporation Patiala,Patiala,Punjab,10000,Full Time,5 Months,1,10-02-2024,livelihood
+228,INTERNS FOR DAY-NULM UNDER MC AMRITSAR,Municipal Corporation Amritsar,Amritsar,Punjab,10000,Full Time,8 Weeks,3,14-11-2023,livelihood
+229,STATE-LEVEL INTERNS - KUDUMBASHREE,KUDUMBASHREE,Thiruvananthapuram,Kerala,8000,Full Time,3 Months,3,31-05-2024,livelihood
+230,CITY LEVEL - INTERNS - KUDUMBASHREE,KUDUMBASHREE,Thiruvananthapuram,Kerala,8000,Full Time,1 month,93,04-06-2024,livelihood
+231,DAY-NULM,MUNICIPAL CORPORATION LUDHIANA,Ludhiana,Punjab,10000,Full Time,12 Weeks,1,02-12-2023,livelihood
+232,SOCIAL EXPERT,NAGPUR MUNICIPAL CORPORATION NAGPUR,Nagpur,Maharashtra,0,Full Time,6 Months,7,10-12-2023,livelihood
+233,LIVELIHOOD AND SKILL DEVELOPMENT -TULIP,"Urban Local Body, Rahatgarh",Sagar,Madhya Pradesh,0,Full Time,2 Months,1,18-12-2023,capacity
+234,DAYNULM INTERN,Manmad Municipal Council,Manmad,Maharashtra,0,Full Time,8 Weeks,3,18-12-2023,livelihood
+235,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,Municipal Council Jagraon,Jagraon,Punjab,10000,Full Time,8 Weeks,1,20-03-2024,livelihood
+236,INTERSHIP UNDER DAY NULM,CITY MUNCIPAL COUNCIL SHORAPUR,Shorapur,Karnataka,0,Full Time,5 Months,4,25-01-2024,livelihood
+237,INTERNSHIP UNDER DAY NULM,CMC Yadgiri,Yadgir,Karnataka,0,Full Time,5 Months,6,14-02-2024,livelihood
+238,INTERNSHIP UNDER DAY NULM,TOWN MUNCIPAL KAKKERA,Kakkera,Karnataka,0,Full Time,5 Months,3,19-03-2024,livelihood
+239,INTERSHIP UNDER DAY NULM,TOWN MUNCIPAL COUNCIL KEMBHAVI,Kembhavi,Karnataka,0,Full Time,5 Months,2,05-02-2024,livelihood
+240,INTERNSHIP UNDER DAY NULM,TOWN PANCHAYATH HUNASAGI,Hunsagi,Karnataka,0,Full Time,5 Months,1,31-01-2024,livelihood
+241,INTERNSHIP UNDER DAY NULM,TMC Gurumatkal,Gurumatkal,Karnataka,0,Full Time,5 Months,2,31-01-2024,livelihood
+242,DEENDAYAL ANTYODAYA YOJANE NULM,CITY MUNICIPAL COUNCIL,Chickmagalur,Karnataka,0,Full Time,5 Months,11,05-02-2024,livelihood
+243,INTERSHIP UNDER DAY NULM,City Corporation,Davangere,Karnataka,2500,Full Time,8 Weeks,38,29-02-2024,livelihood
+244,INTERN FOR DAYNULM,Town Municipal Council Kadur,Kadur,Karnataka,0,Part Time,3 Months,3,05-02-2024,livelihood
+245,SURVEYOR INTERN,Kaup TMC,Kaup,Karnataka,8334,Full Time,3 Months,5,24-09-2024,livelihood
+246,PM SVANIDHI INTERNSHIP,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,31-01-2024,livelihood
+247,DAY-NULM/PM SVANIDHI INTERN,Shikaripura TMC,Shikaripura,Karnataka,5000,Full Time,5 Months,3,15-02-2024,livelihood
+248,PM SVANIDHI INTERNSHIP,Town Panchayat Saligrama,Udipi,Karnataka,1000,Full Time,5 Months,1,11-03-2024,livelihood
+249,SELF HELP GROUP,UDUPI CMC,Udipi,Karnataka,5000,Full Time,2 Months,10,30-10-2024,livelihood
+250,PM SVANIDHI SOCIO ECONOMIC SURVEY,TOWN MUNICIPAL COUNCIL KUNDAPURA 576201,Udipi,Karnataka,1000,Part Time,2 Months,1,05-02-2024,livelihood
+251,DAYNULM INTERN,Town Panchayath Jogkargal,Jog-Kargal,Karnataka,5000,Full Time,2 Months,1,31-01-2024,livelihood
+252,SHELTER FOR URBAN HOMELESS,UDUPI CMC,Udipi,Karnataka,5000,Part Time,2 Months,10,03-02-2024,livelihood
+253,DAY NULM INTERNS,Town Municipal Council Shiralakoppa,Shikaripura,Karnataka,5000,Full Time,3 Months,1,01-08-2024,livelihood
+254,DAY NULM AND PMSVANIDHI,Mangaluru City Corporation,Mangalore,Karnataka,2500,Full Time,2 Months,14,26-10-2024,project-management
+255,SELF EMPLOYMENT PROGRAMME DAY NULM,UDUPI CMC,Udipi,Karnataka,5000,Full Time,2 Months,10,03-02-2024,livelihood
+256,PM SVANIDHI INTERNSHIP,Sullia Town Panchayath,Sullia,Karnataka,2500,Full Time,2 Months,1,06-11-2024,livelihood
+257,DAYNULM INTERN,TOWN MUNICIPAL COUNCIL KAMPLI,Kampli,Karnataka,5000,Part Time,2 Months,6,02-03-2024,livelihood
+258,DAY NULM AND PMSVANIDHI,Town Panchayath Tekkalakote,Tekkalakote,Karnataka,2500,Full Time,2 Months,3,07-02-2024,project-management
+259,THE URBAN LEARNING INTERNSHIP PROGRAM (TULIP),Vitla Town Panchayath,Vitla,Karnataka,2500,Part Time,2 Months,1,03-02-2024,livelihood
+260,"URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",TMC Tarikere,Tarikere,Karnataka,1000,Full Time,5 Months,4,08-04-2024,entrepreneurship
+261,THE URBAN LEARNING INTERNSHIP PROGRAMME (TULIP),Ballari City Corporation,Bellary,Karnataka,2500,Full Time,2 Months,35,20-02-2024,livelihood
+262,DAY NULM AND PMSVANIDHI,Town Municipal Council,Sandur,Karnataka,2500,Full Time,2 Months,3,07-02-2024,project-management
+263,DAY NULM AND PMSVANIDHI,Town Panchayath Kudathini,Kudathini,Karnataka,2500,Full Time,2 Months,3,08-02-2024,project-management
+264,DAYNULM INTERN,TOWN MUNICIPAL COUNCIL KAMPLI,Kampli,Karnataka,5000,Full Time,2 Months,6,06-02-2024,livelihood
+265,DAY NULM AND PMSVANIDHI,TOWN MUNICIPAL COUNCIL KUREKUPPA,Bellary,Karnataka,2500,Part Time,2 Months,2,08-02-2024,project-management
+266,DAY NULM AND PMSVANIDHI,TMC KURUGODU,Kurugodu,Karnataka,2500,Full Time,2 Months,2,08-02-2024,project-management
+267,LEARNING ABOUT DAY NULM SCHEMES,CMC Siruguppa,Siruguppa,Karnataka,2500,Part Time,12 Months,5,08-02-2024,livelihood
+268,OFFICE ASSISTANT,Town Municipal Council Ankola,Ankola,Karnataka,5000,Full Time,5 Months,3,09-02-2024,livelihood
+269,DAY NULM AND PMSVANIDHI,CMC Siruguppa,Siruguppa,Karnataka,2500,Full Time,2 Months,5,08-02-2024,project-management
+270,DAY NULM AND PMSVANIDHI,CMC Siruguppa,Siruguppa,Karnataka,2500,Part Time,2 Months,5,08-02-2024,project-management
+271,DAY NULM AND PMSVANIDHI,CMC Siruguppa,Siruguppa,Karnataka,2500,Part Time,2 Months,5,08-02-2024,project-management
+272,DEENDAYAL ANTYODAYA YOJANE NULM,City Municipal Council,Kollegal,Karnataka,2500,Full Time,2 Months,6,15-02-2024,livelihood
+273,PMSVANIDHI AND DAYNULM INTERN,City Municipal Council Puttur DK,Puttur,Karnataka,2500,Part Time,2 Months,3,15-02-2024,project-management
+274,DAY NULM AND PMSVANIDHI,CMC Siruguppa,Siruguppa,Karnataka,2500,Full Time,2 Months,5,07-02-2024,project-management
+275,DAY NULM INTERNS,Town Panchayat Tavaragera,Tavaragera,Karnataka,3000,Full Time,2 Months,2,22-03-2024,livelihood
+277,DAY NULM AND PMSVANIDHI,TOWNMUNCIPAL OFFICE HARAPANAHALLI,Harapanahalli,Karnataka,2500,Full Time,2 Months,4,17-02-2024,project-management
+281,DAY NULM AND PMSVANIDHI,TOWNMUNCIPAL OFFICE HARAPANAHALLI,Harapanahalli,Karnataka,2500,Full Time,2 Months,4,17-03-2024,project-management
+283,PM SVANIDHI INTERNSHIP,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,30-05-2024,livelihood
+284,TULIP INTERNS UNDER DAY-NULM PROGRAMME,TOWN MUNICIPAL COUNCIL NARAGUND,Nargund,Karnataka,5000,Full Time,12 Weeks,4,20-11-2024,livelihood
+285,"INTERN FOR URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",CITY MUNICIPAL COUNCIL CHANNAPATNA,Channapatna,Karnataka,2000,Full Time,2 Months,8,17-02-2024,entrepreneurship
+286,PROGRAMME ORGANISER TMC SAKLESHPURA LIMIT,TMC SAKLESHPURA,Sakleshpur,Karnataka,20000,Part Time,3 Months,2,28-02-2024,livelihood
+287,DAY NULM AND PMSVANIDHI,TOWNMUNCIPAL OFFICE HARAPANAHALLI,Harapanahalli,Karnataka,2500,Part Time,2 Months,4,14-02-2024,project-management
+288,PMSVANIDHI AND DAYNULM INTERN,Kotekar Town Panchayath,Kotekar,Karnataka,2500,Full Time,6 Months,1,02-12-2024,project-management
+289,NULM TULIP INTERN,Town Panchayath Nayakanahatti,Nayakanahatti,Karnataka,0,Part Time,5 Months,2,15-02-2024,livelihood
+290,"INTERN FOR URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR",CITY MUNICIPAL COUNCIL CHITRADURGA,Chitradurga,Karnataka,2500,Full Time,2 Months,14,10-12-2024,entrepreneurship
+291,TULIP INTERNS UNDER PM SVANIDHI DAY-NULM PROGRAMME FOR TMC RON,Town Municipal Council Ron,Ron,Karnataka,5000,Full Time,12 Weeks,2,19-02-2024,livelihood
+292,DAY NULM AND PMSVANIDHI,TOWNMUNCIPAL OFFICE HARAPANAHALLI,Harapanahalli,Karnataka,2500,Part Time,2 Months,4,14-02-2024,project-management
+293,DAY NULM AND PMSVANIDHI,Tmc Bangarpet,Kolar,Karnataka,1650,Full Time,3 Months,4,24-05-2024,project-management
+294,NULM TRAINER,TOWN MUNCIPAL COUNCIL Mudalgi,Mudalgi,Karnataka,5000,Full Time,3 Months,1,20-06-2024,livelihood
+295,DAY NULM AND PMSVANIDHI,Town Panchayath Yelandur,Yelandur,Karnataka,2500,Full Time,2 Months,1,25-02-2024,project-management
+296,DAY-NULM/PM SVANIDHI INTERN,City Municipal Council,Hiriyur,Karnataka,5000,Full Time,3 Months,5,20-02-2024,livelihood
+297,DAY NULM AND PMSVANIDHI,Town Panchayath Yelandur,Yelandur,Karnataka,1666,Part Time,3 Months,1,05-10-2024,project-management
+298,DAY NULM INTERNS,"TOWN MUNICIPAL COUNCIL, SANKESHWAR",Sankeshwar,Karnataka,5000,Full Time,3 Months,1,19-02-2024,livelihood
+299,NULM INTERN,TOWN MUNICIPAL COUNCIL KUMTA,Kumta,Karnataka,0,Full Time,3 Months,2,29-02-2024,livelihood
+300,DAY NULM AND PMSVANIDHI,Town Panchayat Yellapur,Yellapur,Karnataka,1666,Full Time,3 Months,2,15-12-2024,project-management
+301,DAY NULM AND PMSVANIDHI,Town Panchayat Kalagi,Kalagi,Karnataka,0,Full Time,3 Months,1,14-02-2024,project-management
+302,TULIP INTERNS UNDER DAY-NULM PROGRAMME,TOWN PANCHAYATH MOLAKALMURU,Molkalmuru,Karnataka,5000,Part Time,3 Months,1,19-02-2024,livelihood
+303,DAY-NULM/PM SVANIDHI INTERN,Gundlupet Town Municipal council,Chamrajnagar,Karnataka,2500,Part Time,2 Months,3,17-02-2024,livelihood
+304,DAY NULM AND PMSVANIDHI,Municipality Robertsonpet,Robertsonpet,Karnataka,1666,Full Time,1 Months,11,31-03-2025,project-management
+305,DAY-NULM,CITY MUNICIPAL COUNCIL Harihara,Harihar,Karnataka,1666,Full Time,12 Weeks,8,19-02-2024,livelihood
+306,DAY NULM INTERNS,City Corporation Vijayapura,Bijapur,Karnataka,1667,Full Time,3 Months,28,01-07-2024,livelihood
+307,DEENDAYAL ANTYODAYA YOJANE NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Part Time,3 Months,1,22-02-2024,livelihood
+308,07 NOS INTERNS FOR DAY-NULM AND PM SWANIDHI IMPLEMENTATION PROGRAMME,CITY MUNICIPAL COUNCIL CHALLAKERE,Challakere,Karnataka,2500,Full Time,3 Months,7,21-02-2024,livelihood
+309,DAY NULM AND PMSVANIDHI,"CITY MUNICIPAL COUNCIL,SIRSI",Sirsi,Karnataka,5000,Full Time,12 Weeks,5,30-11-2024,project-management
+310,DAY NULM AND PMSVANIDHI,Town Municipal Council Bhatkal,Bhatkal,Karnataka,5000,Full Time,1week,2,06-12-2024,project-management
+311,INTERN FOR DAYNULM,Town Municipal Council Birur,Birur,Karnataka,3000,Full Time,3 Months,2,08-03-2024,livelihood
+312,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,Town Municipal Council Bankapura,Bankapura,Karnataka,2500,Full Time,2 Months,1,24-02-2024,livelihood
+313,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,Town Panchayat Guttal,Guttal,Karnataka,2500,Full Time,2 Months,2,24-02-2024,livelihood
+314,UNTERNS IN THE URBAN LEARNING INTERNSHIP PROGRAMME,CITY MUNICIPAL COUNCIL SINDHANUR,Sindhanur,Karnataka,0,Full Time,6 Months,10,15-02-2024,livelihood
+316,SUPPORT TO STREET VENDORS,CITY MUNICIPAL COUNCIL JAMKHANDI,Jamkhandi,Karnataka,5000,Full Time,2 Months,2,22-02-2024,livelihood
+317,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),CITY MUNICIPAL COUNCIL JAMKHANDI,Jamkhandi,Karnataka,5000,Full Time,2 Months,2,22-02-2024,finance
+318,INTERSHIP UNDER DAY NULM,Mysuru City Corporation,Mysore,Karnataka,1600,Full Time,3 Months,68,15-11-2024,livelihood
+319,INTERN FOR PMSVANIDHI AND STREET VENDORS,K R NAGARA TMC,Mysore,Karnataka,5000,Full Time,12 Weeks,3,02-03-2024,project-management
+320,ENGAGEMENT OF INTERNS UNDER DAY-NULM,TMC KONNUR,Konnur,Karnataka,5000,Part Time,3 Months,4,29-02-2024,livelihood
+321,INTERNSHIP FOR DEGREE STUDENTS UNDER DAYNULM,Town Panchayath Mudigere,Mudigere,Karnataka,5000,Part Time,5 Months,1,29-02-2024,livelihood
+322,URBAN LEARNING INTERNSHIP PROGRAM,"TOWN MUNICIPAL COUNCIL, MANVI",Manvi,Karnataka,0,Full Time,3 Months,8,17-02-2024,livelihood
+323,DAYNULM INTERN,Tmc Bangarpet,Kolar,Karnataka,1660,Part Time,3 Months,1,22-02-2024,livelihood
+324,DAY-NULM,Town Panchayath Vemagal-Kurugal,Kolar,Karnataka,1660,Part Time,3 Months,1,22-02-2024,livelihood
+325,SELF EMPLOYMENT PROGRAMME - INDIVIDUAL,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+326,SHG BANK LINKAGE,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,finance
+327,SELF HELP GROUP,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,12-06-2024,livelihood
+328,SUPPORT TO URBAN STREET VENDORS,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+329,SHELTER FOR URBAN HOMELESS,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+330,AREAL LEVEL FEDERATION,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+331,DAY NULM ENTREPRENEURSHIPDEVELOPMENT,TOWN PANCHAYAT SIDDAPUR,Siddapur,Karnataka,1000,Full Time,5 Months,1,07-04-2024,entrepreneurship
+332,DAY-NULM,Hubballi Dharwad Municipal Corporation,Hubli,Karnataka,2500,Part Time,2 Months,52,27-02-2024,livelihood
+333,DAYNULM INTERN,CITY MUNICIPAL COUNCIL DODDABALLAPUR,Doddaballapur,Karnataka,0,Full Time,3 Months,10,22-02-2024,livelihood
+334,SELF HELP GROUP SEP SUSV SMID,Town Municipal Council Jewargi,Jewargi,Karnataka,5000,Full Time,45days,6,30-10-2024,project-management
+335,DAY NULM AND PMSVANIDHI,CMC Chamarajanagara,Chamrajnagar,Karnataka,2500,Full Time,2 Months,8,31-10-2024,project-management
+336,DAYNULM INTERN,Town Municipal Council Kustagi,Kustagi,Karnataka,5000,Part Time,3 Months,1,28-02-2024,livelihood
+337,DAY-NULM/PM SVANIDHI INTERN,Gundlupet Town Municipal council,Chamrajnagar,Karnataka,2500,Part Time,2 Months,3,15-03-2024,livelihood
+338,DAYNULM INTERNS,TP BILIGI,Biligi,Karnataka,5000,Part Time,3 Months,1,29-03-2024,livelihood
+339,DAYNULM INTERN,Town Municipal Council Indi,Indi,Karnataka,1666,Full Time,3 Months,4,29-02-2024,livelihood
+340,DAY NULM INTERNS,TP Sargur,Mysore,Karnataka,1667,Full Time,3 Months,1,11-07-2024,livelihood
+341,DAYNULM INTERN,Town Panchayat Chadchan,Vijayapura,Karnataka,1666,Full Time,3 Months,1,01-03-2024,livelihood
+342,DEENDAYAL ANTYODAYA YOJANE NULM,TOWN PANCHAYATH ALUR,Alur,Karnataka,5000,Full Time,8 Weeks,2,30-04-2024,livelihood
+343,DAYNULM INTERN,Town Municipal Council Talikote,Talikote,Karnataka,1666,Full Time,3 Months,2,01-03-2024,livelihood
+344,DAYNULM INTERN,Deparment Directorate of Muncipal Admistration,Nalatawad,Karnataka,1667,Full Time,3 Months,1,01-03-2024,livelihood
+345,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,TMC Shiggaon,Shiggaon,Karnataka,2500,Full Time,2 Months,3,01-10-2024,livelihood
+346,DAY NULM AND PMSVANIDHI,TMC Wadi,Kalburgi,Karnataka,0,Full Time,3 Months,1,08-03-2024,project-management
+347,DAY NULM AND PMSVANIDHI,City Municipal Council Shahabad,Shahabad,Karnataka,0,Full Time,3,6,27-02-2024,project-management
+348,DAY-NULM/PM SVANIDHI INTERN,TOWN MUNICIPAL COUNCIL,Chincholi,Karnataka,5000,Part Time,3 Months,2,26-02-2024,livelihood
+349,URBAN LEARNING INTERNSHIP PROGRAM,Town Municipal Council Aland,Aland,Karnataka,5000,Full Time,6 Months,4,27-02-2024,livelihood
+350,URBAN LEARNING INTERNSHIP PROGRAM,Town Municipal Council Afzalpur,Afzalpur,Karnataka,5000,Full Time,6 Months,3,05-03-2024,livelihood
+351,SKILL AND CAPACITY DEVELOPMENT INTERNSHIP,TOWN MUNICIPAL COUNCIL HANAGAL,Hangal,Karnataka,2500,Full Time,2 Months,3,26-02-2024,capacity
+352,DAYNULM INTERN,TMC H.D.Kote,Mysore,Karnataka,1667,Part Time,3 Months,2,29-02-2024,livelihood
+353,A STUDY ON PERFORMANCE OF WOMEN SHGS ISSUES AND CHALLENGES OF SELF HELP GROUPS,City Municipal Council Haveri,Haveri,Karnataka,2500,Part Time,3 Months,6,06-09-2024,research
+354,DAY NULM INTERN,TMC Mudebihal,Muddebihal,Karnataka,1666,Full Time,3 Months,3,02-03-2024,livelihood
+355,DAY NULM INTERN,TOWN PANCHAYAT MANAGULI,Managuli,Karnataka,1666,Full Time,3 Months,2,05-03-2024,livelihood
+356,INTERSHIP UNDER DAY NULM,City Corporation Belagavi,Belgaum,Karnataka,5000,Full Time,3 Months,35,14-11-2024,livelihood
+357,DAYNULM INTERN,TMC TNARASIPURA,T. Narsipur,Karnataka,1667,Full Time,3 Months,3,07-06-2024,livelihood
+358,DAY NULM AND PMSVANIDHI,"City Municipal Council, Nanjangud",Nanjangud,Karnataka,1666,Full Time,3 Months,5,30-06-2024,project-management
+359,DAYNULM INTERN,TMC SINDAGI,Sindagi,Karnataka,1666,Full Time,3 Months,4,08-03-2024,livelihood
+360,DAYNULM INTERN,Town Municipal Council BasavanaBagewadi,BasavanaBagewadi,Karnataka,1666,Full Time,3 Months,3,08-03-2024,livelihood
+361,DAYNULM INTERN,Town Panchayat Nidagundi,Nidagundi,Karnataka,1666,Full Time,3 Months,1,03-07-2024,livelihood
+362,DAYNULM INTERN,Town Panchayat Devarahipparagi,Vijapura,Karnataka,1666,Full Time,3 Months,1,11-03-2024,livelihood
+363,DAYNULM INTERNS,GADAG BETGAERI CITY MUNICIPAL COUNCIL,Gadag,Karnataka,1666,Full Time,12 Weeks,15,10-06-2024,livelihood
+364,DAY NULM AND PMSVANIDHI,Hubballi Dharwad Municipal Corporation,Hubli,Karnataka,2500,Part Time,2 Months,52,04-03-2024,project-management
+365,DAY NULM INTERNS,City Municipal council Kanakapura,Kanakapura,Karnataka,5000,Part Time,12 Weeks,8,19-03-2024,livelihood
+366,DEENDAYAL ANTYODAYA YOJANE NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Full Time,3 Months,1,14-03-2024,livelihood
+367,DAY NULM AND PMSVANIDHI,TMC Malur,Malur,Karnataka,1650,Full Time,3 Months,3,24-09-2024,project-management
+368,NULM INTERN,CITY MUNICIPAL COUNCIL,Ramanagara,Karnataka,5000,Full Time,11 Months,11,28-03-2024,livelihood
+369,DAYNULM INTERN,Town Panchayath Arkalagudu,Arkalgudu,Karnataka,1666,Full Time,3 Months,1,14-03-2024,livelihood
+370,STUDENT INTERNSHIP,Thirthahalli,Shivamogga,Karnataka,1600,Part Time,3 Months,1,15-03-2024,livelihood
+371,STUDENT INTERNSHIP,Thirthahalli,Shivamogga,Karnataka,1600,Full Time,3 Months,1,15-03-2024,livelihood
+372,DAY NULM,Town Panchayat Alnavar,Dharwad,Karnataka,2500,Full Time,2 Months,3,15-07-2024,livelihood
+373,52,Hubballi Dharwad Municipal Corporation,Hubli,Karnataka,2500,Part Time,2 Months,52,15-03-2024,livelihood
+374,EFFECTIVENESS OF SHELTER FOR URBAN HOMELESS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,12,08-10-2024,livelihood
+375,DAYNULM INTERN,TOWN PANCHAYAT KUNDAGOL,Kundgol,Karnataka,0,Full Time,3 Months,2,20-03-2024,livelihood
+376,SKILL AND CAPACITY DEVELOPMENT INTERNSHIP,Town Panchayat Kerur,Kerur,Karnataka,3000,Part Time,6 Months,2,29-03-2024,capacity
+377,DAYNULM INTERNS,Shivamogga City Corporation,Shivamogga,Karnataka,1666,Full Time,3 Months,29,05-04-2024,livelihood
+378,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Full Time,2 Months,3,22-03-2024,livelihood
+379,DAY-NULM,TMC Belur,Belur,Karnataka,5000,Full Time,6 Months,2,22-03-2024,livelihood
+380,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Part Time,2 Months,3,15-03-2024,livelihood
+381,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Full Time,2 Months,3,15-03-2024,livelihood
+382,PROMOTE TRADITIONAL CRAFTS AND ARTISANAL SKILLS THROUGH INNOVATIVE METHOD,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,12,08-10-2024,livelihood
+383,DAY-NULM,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,Months,2,16-03-2024,livelihood
+384,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Full Time,2 Months,3,16-03-2024,livelihood
+385,INNOVATIVE METHODS TO PROMOTE WOMEN SHG PRODUCTS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,12,08-10-2024,livelihood
+386,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Part Time,2 Months,3,16-03-2024,livelihood
+387,A STUDY ON SHGS INVOLVED IN DIFFERENT CATEGORIES OF,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,10,22-03-2024,research
+388,DAY-NULM,TMC Annigeri,Annigeri,Karnataka,0,Full Time,3 Months,3,16-03-2024,livelihood
+389,INTERN IN THE URBAN LEARNING INTERSHIP PROGRAMME,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,25-03-2024,livelihood
+390,DAY-NULM,Town Municipal Council Hadagali,Huvinahadagali,Karnataka,2500,Full Time,2 Months,3,23-03-2024,livelihood
+391,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,TOWN MUNICIPAL COUNCIL MAHALINGPUR,Mahalingapura,Karnataka,5000,Part Time,2 Months,5,16-03-2024,livelihood
+392,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,TOWN MUNICIPAL COUNCIL MAHALINGPUR,Mahalingapura,Karnataka,5000,Part Time,2 Months,5,16-03-2024,livelihood
+393,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,TOWN MUNICIPAL COUNCIL MAHALINGPUR,Mahalingapura,Karnataka,5000,Part Time,2 Months,5,16-03-2024,livelihood
+394,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,TOWN MUNICIPAL COUNCIL MAHALINGPUR,Mahalingapura,Karnataka,5000,Part Time,2 Months,5,16-03-2024,livelihood
+395,MOBILIZATION OF URBAN POOR AND BUILDING COMMUNITY INSTITUTION,TOWN MUNICIPAL COUNCIL MAHALINGPUR,Mahalingapura,Karnataka,5000,Part Time,2 Months,5,16-03-2024,livelihood
+396,PMSVANIDHI AND DAYNULM INTERN,Town Panchayat Saligrama,Udipi,Karnataka,2500,Part Time,2 Months,1,13-05-2024,project-management
+397,DAY-NULM,TOWN PANCHAYATH KUDLIGI,Kudligi,Karnataka,2500,Full Time,2 Months,2,20-03-2024,livelihood
+398,DAY-NULM,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,2 Months,2,17-03-2024,livelihood
+399,DAY-NULM/PM SVANIDHI INTERN,Hubballi Dharwad Municipal Corporation,Hubli,Karnataka,2500,Part Time,2 Months,52,16-03-2024,livelihood
+400,DAY NULM,City Municipal Council,Hospet,Karnataka,2500,Full Time,2 Months,17,16-03-2024,livelihood
+401,DAYNULM,City Municipal Council,Hospet,Karnataka,2500,Full Time,2 Months,17,16-03-2024,livelihood
+402,DAYNULM INTERNS,TOWN MUNICIPAL COUNCIL HAGARIBOMMANAHALLI,H.B.Halli,Karnataka,2500,Full Time,2 Months,3,02-04-2024,livelihood
+403,DAY-NULM,TOWN PANCHAYAT KALAGHATAGI,Kalghatagi,Karnataka,0,Full Time,3 Months,2,16-03-2024,livelihood
+404,DAY-NULM,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,2 Months,2,16-03-2024,livelihood
+405,DAY-NULM,TOWN PANCHAYATH KUDLIGI,Kudligi,Karnataka,2500,Full Time,2 Months,2,17-03-2024,livelihood
+406,DAY-NULM,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,2 Months,2,16-03-2024,livelihood
+407,PM SVANIDHI,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,2 Months,2,16-03-2024,livelihood
+408,DAY NULM,TOWN PANCHAYATH KUDLIGI,Kudligi,Karnataka,2500,Part Time,2 Months,2,16-03-2024,livelihood
+409,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,25-03-2024,livelihood
+410,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,25-03-2024,livelihood
+412,IMPACT OF SHGS ON AN EMPOWERMENT OF WOMEN: A STUDY IN BBMP ZONES IN BANGALORE,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,13,22-03-2024,research
+413,PM SVANIDHI,TOWN PANCHAYATH KOTTUR,Kottur,Karnataka,2500,Part Time,2 Months,2,17-03-2024,livelihood
+414,A STUDY ON PERFORMANCE OF WOMEN SHGS ISSUES AND CHALLENGES OF SELF HELP GROUPS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,9,08-10-2024,research
+415,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,10,22-03-2024,livelihood
+416,DAY-NULM,TOWN PANCHAYATH KUDLIGI,Kudligi,Karnataka,2500,Full Time,2 Months,2,17-03-2024,livelihood
+417,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,25-03-2024,livelihood
+418,DAYNULM,TOWN PANCHAYAT KALAGHATAGI,Kalghatagi,Karnataka,5000,Full Time,3 Months,2,20-03-2024,livelihood
+419,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,25-03-2024,livelihood
+421,DAY NULM INTERNS,City Municipal Council,Hospet,Karnataka,2500,Full Time,2 Months,18,20-08-2024,livelihood
+422,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,18-03-2024,livelihood
+423,PM SVANIDHI,TOWN PANCHAYATH KUDLIGI,Kudligi,Karnataka,2500,Part Time,2 Months,2,18-03-2024,livelihood
+424,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Part Time,2 Months,1,18-03-2024,livelihood
+425,DAY-NULM,"Town Panchayat, Mariyammanahalli",Hospet,Karnataka,2500,Full Time,2 Months,2,19-03-2024,livelihood
+428,NULM & SVANIDHI,CITY MUNICIPAL COUNCIL CHICKBALLAPUR,Chikkaballapur,Karnataka,1666,Part Time,3 Months,7,26-03-2024,livelihood
+429,STUDENT INTERNSHIP,Thirthahalli,Shivamogga,Karnataka,1600,Part Time,3 Months,1,25-03-2024,livelihood
+430,EFFECTIVENESS OF SHELTER FOR URBAN HOMELESS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,12,27-03-2024,livelihood
+431,PROMOTE TRADITIONAL CRAFTS AND ARTISANAL SKILLS THROUGH INNOVATIVE METHOD,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,1,27-03-2024,livelihood
+432,INNVOTIVE METHODS TO PROMOTE WOMEN SHG PRODUCTS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,12,27-03-2024,livelihood
+433,A STUDY ON SHGS INVOLVED IN DIFFERENT CATEGORIES OF,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,10,08-10-2024,research
+435,IMPCAT OF SHGS AN ON EMPOWERMENT OF WOMEN : A STUDY IN BBMP ZONES BENGALURU,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,13,08-10-2024,livelihood
+436,A STUDY PERFORMANCE OF WOMEN SHGS ISSUES AND CHALLENGES OF SELF HELP GROUP,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,9,27-03-2024,livelihood
+437,IMPROVED LIFE STYLE OF MEMBERS THROUGH SHG,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,9,27-03-2024,livelihood
+438,DAY NULM INTERNS,Town Panchayath Anavatti,Shivamogga,Karnataka,5000,Full Time,3 Months,1,30-03-2024,livelihood
+441,PM SVANIDHI INTERNSHIP,TMC Annigeri,Annigeri,Karnataka,2500,Full Time,3 Months,3,12-04-2024,livelihood
+442,SELF HELP GROUP,Town Panchayath Holehonnur,Shivamogga,Karnataka,1666,Full Time,12 Weeks,1,30-03-2024,livelihood
+443,DAY-NULM SOCIAL MEDIA INTERN,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,2,19-06-2024,social-media
+444,IMPROVED LIFE STYLE OF MEMBERS THROUGH SHG,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,6,08-10-2024,livelihood
+445,INNVOTIVE METHODS TO PROMOTE WOMEN SHG PRODUCTS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,10,30-03-2024,livelihood
+446,EFFECTIVENESS OF SHELTER FOR URBAN HOMELESS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,4,01-04-2024,livelihood
+447,INNOVATIVE METHODS TO PROMOTE WOMEN SHG PRODUCTS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,8,01-04-2024,livelihood
+448,A STUDY ON SHGS INVOLVED IN DIFFERENT CATEGORIES OF,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,4,01-04-2024,research
+450,IMPACT OF SHGS ON AN EMPOWERMENT OF WOMEN: A STUDY IN BBMP ZONES IN BANGALORE,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,10,01-04-2024,research
+451,DAY NULM INTERNS MULGUND TP,Town Panchayat Council Mulgund,Mulagunda,Karnataka,2500,Full Time,2 Months,2,13-10-2024,livelihood
+452,A STUDY ON PERFORMANCE OF WOMEN SHGS ISSUES AND CHALLENGES OF SELF HELP GROUPS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,2 Months,10,01-04-2024,research
+453,DAY-NULM PROJECT MANAGEMENT INTERN,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,50,13-06-2024,project-management
+454,DAY-NULM ENTERPRENEURSHIP DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,2,29-04-2024,livelihood
+455,DAY-NULM WEBSITE DESIGN WITH INTERACTIVE DASHBOARD & MOBILE APPLICATION DEVELOPMENT,DAY NULM,New Delhi,Delhi,0,Full Time,2 Months,50,13-06-2024,digital
+456,PM SVANIDHI INTERNSHIP,Town Panchayat Kukanor,Kukanur,Karnataka,1667,Full Time,3 Months,5,31-08-2024,livelihood
+457,SELF HELP GROUP SEP SUSV SMID,Town Panchayat Kukanor,Kukanur,Karnataka,3000,Full Time,3 Months,1,31-08-2024,project-management
+458,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,Town Panchayat Tavaragera,Tavaragera,Karnataka,3000,Full Time,3 Months,2,20-04-2024,livelihood
+459,STUDENT INTERNSHIP,Town Municipal Council,Channarayapatna,Karnataka,5000,Full Time,12 Months,2,06-05-2024,livelihood
+461,INTERN FOR NULM,Town Municipal Council Holenarasipura,Holenarsipur,Karnataka,4000,Full Time,3 Months,2,22-08-2024,livelihood
+462,DAY NULM,Town Municipal Council Srinivasapura,Srinivasapura,Karnataka,1666,Full Time,3 Months,1,16-04-2024,livelihood
+463,DAY-NULM/PM SVANIDHI INTERN,CITY MUNICIPAL COUNCIL DANDELI,Dandeli,Karnataka,5000,Full Time,12 Months,5,06-04-2024,livelihood
+464,SURVEY OF STREET VENDORS,Town Municipal Council Chikkodi,Chikkodi,Karnataka,5000,Part Time,2 Months,2,30-04-2024,livelihood
+465,DATA ENTRY OPERATOR,Municipal Council Kotputli,Jaipur,Rajasthan,9000,Full Time,12 Months,2,26-04-2024,digital
+466,TULIP INTERNS UNDER DAY-NULM PROGRAMME,Town Municipal Council Holenarasipura,Holenarsipur,Karnataka,1600,Full Time,3 Months,2,29-08-2024,livelihood
+467,DAY NULM AND PMSVANIDHI,TMC Annigeri,Annigeri,Karnataka,2500,Part Time,3 Months,3,17-04-2024,project-management
+469,PM SVANIDHI SOCIO ECONOMIC SURVEY,TOWN MUNICIPAL COUNCIL KUNDAPURA 576201,Udipi,Karnataka,2500,Full Time,3 Months,1,25-05-2024,livelihood
+470,DAY NULM,city municipal council mulbagal,Mulbagal,Karnataka,1666,Full Time,3 Months,1,27-09-2024,livelihood
+471,DAYNULM INTERNS,Ullal CMC,Mangalore,Karnataka,2500,Part Time,2 Months,3,16-05-2024,livelihood
+473,DAY NULM AND PMSVANIDHI,Ullal CMC,Mangalore,Karnataka,2500,Full Time,2 Months,3,21-05-2024,project-management
+474,PMSVANIDHI AND DAYNULM INTERN,Kotekar Town Panchayath,Kotekar,Karnataka,2500,Part Time,6 Months,1,31-05-2024,project-management
+475,DAY-NULM/PM SVANIDHI INTERN,"TMC Someshwar ,Dakshina kannnada district",Someshwar,Karnataka,5000,Part Time,3 Months,1,18-05-2024,livelihood
+476,DAY NULM AND PMSVANIDHI,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,30-05-2024,project-management
+477,DAY-NULM PROJECT MANAGEMENT INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,5000,Part Time,3 Months,1,31-05-2024,project-management
+478,PM SVANIDHI INTERNSHIP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+479,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,capacity
+480,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+481,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+482,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+483,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,capacity
+484,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,capacity
+485,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,finance
+486,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+487,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,capacity
+488,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Full Time,3 Months,4,31-05-2024,capacity
+489,PMSVANIDHI AND DAYNULM INTERN,"TMC Someshwar ,Dakshina kannnada district",Someshwar,Karnataka,5000,Part Time,12 Weeks,1,25-05-2024,project-management
+490,PM SVANIDHI,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+491,PM SVANIDHI,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+492,SHELTER FOR URBAN HOMELESS,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+493,PMSVANIDHI INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,project-management
+494,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,finance
+495,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,finance
+496,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+497,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+498,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Full Time,3 Months,5,31-05-2024,livelihood
+499,PM SVANIDHI,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+500,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+501,SHELTER FOR URBAN HOMELESS,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+502,PM SVANIDHI,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+503,SELF EMPLOYMENT PROGRAMME DAY NULM,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+504,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,finance
+505,PM SVANIDHI SOCIO ECONOMIC SURVEY,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Full Time,3 Months,5,31-05-2024,livelihood
+506,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+507,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,finance
+508,THE MEANING OF SELF-EMPLOYED IS EARNING INCOME DIRECTLY FROM ONE'S OWN BUSINESS,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+509,SOCIO ECONOMIC SAMPLE SURVEY OF PMSVANIDHI BENEFICIARIES,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,project-management
+510,SHG- CAPACITY BUILDING INTERN,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,capacity
+511,DEENDAYAL ANTYODAYA YOJANE NULM,Kinnigoli Town Panchayath,Mangalore,Karnataka,2500,Part Time,2 Months,2,30-05-2024,livelihood
+512,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+513,DEENDAYAL ANTYODAYA YOJANE NULM,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,30-05-2024,livelihood
+514,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,4,31-05-2024,livelihood
+515,DAY-NULM,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,30-05-2024,livelihood
+516,DEENDAYAL ANTYODAYA YOJANE NULM,Vitla Town Panchayath,Vitla,Karnataka,2500,Part Time,2 Months,1,31-08-2024,livelihood
+518,DEENDAYAL ANTYODAYA YOJANE NULM,Sullia Town Panchayath,Sullia,Karnataka,2500,Part Time,2 Months,1,29-05-2024,livelihood
+521,DAY NULM INTERNS,Mulki Town Panchayath,Mulki,Karnataka,2500,Part Time,2 Months,1,29-05-2024,livelihood
+522,DEENDAYAL ANTYODAYA YOJANE NULM,TOWN MUNICIPAL COUNCIL MOODUBIDIRE,Moodbidri,Karnataka,2500,Part Time,2 Months,2,28-05-2024,livelihood
+523,LIVELIHOOD AND SKILL DEVELOPMENT -TULIP,"Urban Local Body, Rahatgarh",Sagar,Madhya Pradesh,0,Full Time,2 Months,1,30-05-2024,capacity
+524,"DAY NULM INTERN CMC, CHIKKABALLAPUR",CITY MUNICIPAL COUNCIL CHICKBALLAPUR,Chikkaballapur,Karnataka,1666,Full Time,3 Months,5,03-06-2024,livelihood
+525,DAYNULM-TMC BAGEPALLI,Municipal Admin,Bagepalli,Karnataka,1666,Full Time,3 Months,2,03-06-2024,livelihood
+526,DAYNULM INTERN,Town Municipal Council Hungund,Hungund,Karnataka,5000,Full Time,3 Months,1,04-06-2024,livelihood
+527,SELF HELP GROUP,kalaburagi Mahanagara Palike,Gulbarga,Karnataka,0,Part Time,3 Months,5,31-05-2024,livelihood
+528,DAY NULM INTERNS,Bantwal TMC,Bantwal,Karnataka,5000,Part Time,6 Months,1,01-06-2024,livelihood
+529,INTERSHIP UNDER DAY NULM,Nagar Nigam Jaipur Heritage,Jaipur,Rajasthan,12000,Full Time,6 Months,4,07-06-2024,livelihood
+530,DAY NULM,CITY MUNICIPAL COUNCIL Harihara,Harihar,Karnataka,1666,Full Time,12 Weeks,8,05-10-2024,livelihood
+531,SELF HELP GROUP SEP SUSV SMID,TIRURANGADI MUNICIPALITY,Malappuram,Kerala,0,Full Time,2 Months,1,12-06-2024,project-management
+532,DAYNULM INTERN STUDY OF DAY-NULM ACTIVITIES LIKE PM-SVANIDHI SCHEME SMIDSELF EMPLOYMENT PROGRAMMES,KAYAMKULAM MUNICIPALITY,Alleppey,Kerala,8000,Full Time,2 Months,3,30-07-2024,livelihood
+533,TULIP INTERNS UNDER DAY-NULM PROGRAMME,TOWN PANCHAYATH ALUR,Alur,Karnataka,1666,Full Time,3 Months,1,07-06-2024,livelihood
+535,SELF EMPLOYMENT PROGRAMME GROUP,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+536,CAPACITY BUILDING TRAINING SEP,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,03-01-2025,capacity
+537,CITY LEVEL FEDERATION,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,03-01-2025,livelihood
+538,CAPACITY BUILDING TRAINING SM&ID,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,03-01-2025,capacity
+539,EXPLOSURE VISIT,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+540,PM SVANIDHI,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Part Time,3 Months,1,14-06-2024,livelihood
+541,SVANIDHI SE SAMRUDDHI,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,14-06-2024,livelihood
+542,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,Town Panchayath Arkalagudu,Arkalgudu,Karnataka,1666,Full Time,3 Months,1,12-06-2024,livelihood
+543,SUPPORT TO STREET VENDORS CAPACITY BUILDING TRAINING,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,03-01-2025,capacity
+544,EMPLOYMENT AND SKILL TRAINING PROGRAMME,City Municipal Council Bhadravathi,Bhadravati,Karnataka,1666,Full Time,3 Months,1,03-01-2025,capacity
+545,DAYNULM INTERN,Nilambur Municipality,Nilambar,Kerala,8000,Full Time,2 Months,3,28-06-2024,livelihood
+547,A STUDY ON DAY-NULM COMPONENTS,MALAPPURAM MUNICIPALITY,Malappuram,Kerala,8000,Full Time,2 Months,3,04-11-2024,research
+548,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",Chalakudy Municipality,Trichar,Kerala,8000,Full Time,2 Months,3,29-07-2024,project-management
+549,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Valanchery municipality,Malappuram,Kerala,8000,Full Time,2 Months,3,17-07-2024,project-management
+550,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",PERINTHALMANNA MUNICIPALITY,Perintalmanna,Kerala,8000,Full Time,2 Months,3,17-07-2024,project-management
+552,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",Chalakudy Municipality,Trichar,Kerala,8000,Full Time,2 Months,3,03-07-2024,project-management
+553,DAY-NULM IRINJALAKUDA,Irinjalakuda Municipality,Irinjalakuda,Kerala,8000,Full Time,2 Months,2,25-07-2024,livelihood
+554,DAY NULM PALAKKAD,PALAKKAD MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,3,30-06-2024,livelihood
+555,IMPACT OF SKILLS AND LIVELIHOOD UNDER DAY-NULM ON CITY LEVEL,CHITTUR THATHAMANGALAM MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,20-06-2024,research
+556,IMPACT OF SOCIAL MOBILISATION AND INSTITUTION DEVELOPMENT UNDER DAY-NULM ON CITY LEVEL,CHITTUR THATHAMANGALAM MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,20-06-2024,research
+557,IMPACT OF SUPPORT TO URBAN STREET VENDORS UNDER DAY-NULM ON CITY LEVEL,CHITTUR THATHAMANGALAM MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,09-07-2024,research
+558,IMPACT OF DAY-NULM ON CITY LEVEL,CHERPULASSERY MUNICIPALITY,Shoranur,Kerala,8000,Full Time,2 Months,3,20-06-2024,research
+559,DAYNULM INTERN,Eloor Muncipality,All,Kerala,8000,Full Time,2 Months,3,31-07-2024,livelihood
+560,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",Kanhangad Municipality,Kanhangad,Kerala,8000,Full Time,2 Months,3,31-07-2024,project-management
+561,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,Irinjalakuda Municipality,Irinjalakuda,Kerala,8000,Full Time,2 Months,3,10-07-2024,digital
+562,CITY LEVEL - TULIP INTERNS - NULM KUDUMBASHREE,KONDOTTY MUNICIPALITY,Malappuram,Kerala,8000,Full Time,8 Weeks,4,11-07-2024,livelihood
+563,CITY LEVEL - TULIP INTERNS - NULM KUDUMBASHREE,KOTTAKKAL MUNICIPALITY,Malappuram,Kerala,8000,Full Time,8 Weeks,3,29-07-2024,livelihood
+564,SELF HELP GROUP SEP SUSV SMID,TIRURANGADI MUNICIPALITY,Malappuram,Kerala,8000,Full Time,2 Months,3,07-07-2024,project-management
+565,DAY NULM INTERNS,TP Sargur,Mysore,Karnataka,1667,Full Time,3 Months,1,06-07-2024,livelihood
+566,"NULM INTERNSHIP - STUDY ON SMID, SEP & ESTP",Chavakkad Municipality,Chavakkad,Kerala,8000,Full Time,2 Months,1,17-08-2024,research
+567,NULM - SOCIAL MOBILISATION AND INSTITUTION BUILDING,Pala Municipality,Kottayam,Kerala,8000,Full Time,2 Months,2,28-07-2024,livelihood
+568,NULM INTERNSHIP - STUDY ON UPRP & MODEL CDS,Chavakkad Municipality,Chavakkad,Kerala,8000,Full Time,2 Months,1,17-08-2024,research
+569,NULM-SUPPORT FOR URBAN STREET VENDORS,Pala Municipality,Kottayam,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+570,NULM - SELF EMPLOYMENT PROGRAM,Pala Municipality,Kottayam,Kerala,8000,Full Time,2 Months,1,28-07-2024,livelihood
+571,"NULM INTERNSHIP - STUDY ON SMID, SEP & ESTP KUNNAMKULAM",MUNICIPALITY,Kunnamkulam,Kerala,8000,Full Time,2 Months,1,17-08-2024,research
+572,NULM-:SOCIAL MOBILISATION AND INSTITUTION BUILDING,ERATTUPETTA MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+573,NULM-:SUPPORT FOR URBAN STREET VENDORS,ERATTUPETTA MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+574,NULM-:SELF EMPLOYMENT PROGRAM,ERATTUPETTA MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+575,NULM INTERNSHIP - STUDY ON UPRP KUNNAMKULAM,MUNICIPALITY,Kunnamkulam,Kerala,8000,Full Time,2 Months,1,17-08-2024,research
+576,IMPACT ON SM AND ID UNDER DAY NULM ON CITY LEVEL,PATTAMBI MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,31-07-2024,livelihood
+577,TULIP INTERN - DAYNULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Ottappalam Municipality,Ottappalam,Kerala,8000,Full Time,2 Months,1,09-07-2024,livelihood
+578,IMPACT ON SEP UNDER DAY NULM ON CITY LEVEL,PATTAMBI MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,31-07-2024,livelihood
+579,IMPACT ON SUSV UNDER DAY NULM ON CITY LEVEL,PATTAMBI MUNICIPALITY,Palghat,Kerala,8000,Full Time,2 Months,1,31-07-2024,project-management
+580,TULIP INTERN DAYNULM -SELF EMPLOYMENT PROGRAMME,Ottappalam Municipality,Ottappalam,Kerala,8000,Full Time,2 Months,1,09-07-2024,livelihood
+581,TULIP INTERN DAYNULM -STREET VENDING,Ottappalam Municipality,Ottappalam,Kerala,8000,Full Time,2 Months,1,09-07-2024,livelihood
+582,STUDY ON STREET VENDOR,Town Panchayat Tavaragera,Tavaragera,Karnataka,3000,Full Time,3 Months,5,21-07-2024,research
+583,DAY-NULM INTERN SHIP ON SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT IN PONNANI MUNICIPALITY,Ponnani Municipality,Ponnani,Kerala,8000,Full Time,2 Months,1,24-07-2024,livelihood
+584,DAY-NULM IMPACT STUDY ON SELF EPLOYMENT PROGRAMME AND LINKAGE LOAN SCHEMES,Ponnani Municipality,Ponnani,Kerala,8000,Full Time,2 Months,1,27-07-2024,research
+585,DAY-NULM,Thrikkakara Municipality,Kochi,Kerala,8000,Full Time,2 Months,3,25-07-2024,livelihood
+586,IMPACT ON SM AND ID UNDER DAY NULM ON CITY LEVEL,Shoranur Municipality,Sh...ranar,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+587,IMPACT ON SEP UNDER DAY NULM ON CITY LEVEL,Shoranur Municipality,Sh...ranar,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+588,IMPACT ON SUSV UNDER DAY NULM ON CITY LEVEL,Shoranur Municipality,Sh...ranar,Kerala,8000,Full Time,2 Months,1,05-09-2024,project-management
+589,DEENDAYAL ANTYODAYA YOJANE NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Full Time,3 Months,5,27-06-2024,livelihood
+590,DAY NULM INTERNS,City Municipal Council,Hassan,Karnataka,1666,Full Time,3 Months,1,20-06-2024,livelihood
+591,CITY LEVEL - TULIP INTERNS - NULM KUDUMBASHREE,TANUR MUNICIPALITY,Malappuram,Kerala,8000,Full Time,8 Weeks,3,17-07-2024,livelihood
+592,DAY NULM-TULIP INTERNSHIP PROGRAMME IN KODUNGALLUR MUNICIPALITY,Kodungallur Municipality,Kodungallar,Kerala,8000,Full Time,2 Months,2,30-06-2024,livelihood
+593,DAY NULM - TULIP INTERNSHIP PROGRAMME IN KODUNGALLUR MUNICIPALITY,Kodungallur Municipality,Kodungallar,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+594,STUDY ON WOMEN ENTREPRENEURSHIP - NULM,Kochi Municipal Corporation,Ernakulam,Kerala,8000,Full Time,2 Months,1,01-08-2024,entrepreneurship
+595,STUDY ON KUDUMBASHREE ORGANIZATION - NULM,Kochi Municipal Corporation,Ernakulam,Kerala,8000,Full Time,2 Months,1,30-06-2024,research
+596,DAY NULM TULIP INTERNSHIP IN NORTH PARAVUR MUNICIPALITY,North Paravur Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+597,DAY NULM TULIP INTERNSHIP IN NORTH PARAVUR MUNICIPALITY,North Paravur Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,30-06-2024,livelihood
+598,CITY LEVEL - TULIP INTERNS - NULM KUDUMBASHREE,Tirur Municipal o ce,Tirur,Kerala,8000,Full Time,8 Weeks,2,23-07-2024,livelihood
+599,CITY LEVEL - TULIP INTERNS - NULM KUDUMBASHREE,Tirur Municipal o ce,Tirur,Kerala,8000,Full Time,8 Weeks,1,24-07-2024,livelihood
+600,TULIP INTERN - DAYNULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Mannarkkad Municipality,Palghat,Kerala,8000,Full Time,2 Months,1,17-07-2024,livelihood
+602,TULIP INTERN DAYNULM -SELF EMPLOYMENT PROGRAMME,Mannarkkad Municipality,Palghat,Kerala,8000,Full Time,2 Months,1,17-07-2024,livelihood
+603,TULIP INTERN DAYNULM -STREET VENDING,Mannarkkad Municipality,Palghat,Kerala,8000,Full Time,2 Months,1,17-07-2024,livelihood
+604,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),ANTHOOR MUNICIPALITY,Cannanore,Kerala,8000,Full Time,2 Months,1,05-08-2024,finance
+605,STREET VENDOR,ANTHOOR MUNICIPALITY,Cannanore,Kerala,8000,Full Time,2 Months,1,05-08-2024,livelihood
+606,DAY NULM INTERNSHIP IN WAAKKANCHERY MUNICIPALITY,Wadakkanchery Municipality,Trichar,Kerala,8000,Full Time,2 Months,1,05-07-2024,livelihood
+608,DAY NULM- SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),Payyannur Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,08-08-2024,finance
+609,NULM- STUDY ON STREET VENDOR,Payyannur Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,08-08-2024,research
+610,NULM INTERNSHIP - IMPACT OF NULM SMID SCHEME IN WOMEN NHGS,Neyyattinkara Municipality,Neyyattinkara,Kerala,8000,Full Time,2 Months,1,07-07-2024,research
+611,SMID-IMPACT OF ADS REVOLVING FUND IN ADS AND NHG ACTIVITIES.,Thripunithura Municipality,Tripunittura,Kerala,8000,Full Time,2 Months,1,29-06-2024,research
+612,SEP- STUDY ON MICRO ENTERPRISE FORMED UNDER NULM -SEP & PMFME -IMPACT ON THEIR LIVELIHOOD,Thripunithura Municipality,Tripunittura,Kerala,8000,Full Time,2 Months,1,29-06-2024,entrepreneurship
+613,DAY NULM INTERN,TOWN PANCHAYAT KAMATAGI,Kamatagi,Karnataka,5000,Full Time,2 Months,3,06-07-2024,livelihood
+614,STUDY ON URBAN SHELTER HOMES - NULM,Kochi Municipal Corporation,Ernakulam,Kerala,8000,Full Time,2 Months,1,30-06-2024,research
+615,NULM INTERNSHIP- IMPACT OF NULM SEP SCHEME IN MICRO ENTERPRISES,Neyyattinkara Municipality,Neyyattinkara,Kerala,8000,Full Time,2 Months,1,29-07-2024,entrepreneurship
+616,NULM INTERNSHIP- IMPACT OF PM SVANIDHI SCHEME IN STREET VENDORS,Neyyattinkara Municipality,Neyyattinkara,Kerala,8000,Full Time,2 Months,1,07-07-2024,research
+617,SELF HELP GROUP SEP SUSV SMID,PARAPPANANGADI MUNICIPALITY,Malappuram,Kerala,8000,Full Time,2 Months,3,16-07-2024,project-management
+618,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,CHANGANASSERY MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+619,SUPPORT TO URBAN STREET VENDORS : SUSV NULM,CHANGANASSERY MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,02-07-2024,project-management
+620,SELF EMPLOYMENT PROGRAMME DAY NULM,Guruvayur Municipality,Guruvayur,Kerala,8000,Full Time,2 Months,1,03-08-2024,livelihood
+621,SELF EMPLOYMENT PROGRAMME : SEP NULM,CHANGANASSERY MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+622,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Guruvayur Municipality,Guruvayur,Kerala,8000,Full Time,2 Months,1,03-08-2024,livelihood
+624,"SEP- PRESENT STATUS STUDY OF MICRO ENTERPRISE FORMED USING NULM FUND, CEF & PMFME - MARADU MUNICIPALITY",Maradu Municipality,All,Kerala,8000,Full Time,2 Months,1,19-07-2024,entrepreneurship
+625,INTERNSHIP FOR DAY NULM PROJECT IN PONNANI ULB ON PMSVANIDHI SCHEME,Ponnani Municipality,Ponnani,Kerala,8000,Full Time,2 Months,1,10-08-2024,project-management
+626,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",VARKALA MUNICIPLAITY,Varkkallai,Kerala,8000,Full Time,2 Months,2,02-07-2024,project-management
+627,PM SVANIDHI INTERNSHIP,VARKALA MUNICIPLAITY,Varkkallai,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+628,TVL -SOCIAL MOBILISATION AND INSTITUTION BUILDING,Thiruvalla,Tiruvalla,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+629,TVL -SUPPORT FOR URBAN STREET VENDORS,Thiruvalla,Tiruvalla,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+630,TVL -SELF EMPLOYMENT PROGRAMME,Thiruvalla,Tiruvalla,Kerala,8000,Full Time,2 Months,1,02-07-2024,livelihood
+631,SUSV- PMSVANIDHI LOAN IMPACT ON STREET VENDORS AND THEIR PRESENT STATUS- KOOTHATTUKULAM MUNICIPALITY,Koothattukulam Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,05-07-2024,project-management
+632,SMID - STUDY ON NHG - FORMATION AND REASONS FOR INACTIVE NHG,Koothattukulam Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,05-07-2024,research
+634,DAY NULM IMPACT STUDY ON SELF EMPLOYMENT PROGRAM,Chengannur Municipality,Alleppey,Kerala,8000,Full Time,2 Months,1,20-07-2024,research
+635,SMID - STUDY ON NHG - FORMATION AND REASONS FOR INACTIVE NHG,Muvattupuzha Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,07-08-2024,research
+636,SUSV- PMSVANIDHI LOAN IMPACT ON STREET VENDORS AND THEIR PRESENT STATUS- MUVATTUPUZHA MUNICIPALITY,Muvattupuzha Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,31-07-2024,project-management
+639,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Thalassery Municipality,Tellicherry,Kerala,8000,Full Time,2 Months,1,03-07-2024,livelihood
+640,SELF EMPLOYMENT PROGRAMME DAY NULM,Thalassery Municipality,Tellicherry,Kerala,8000,Full Time,2 Months,1,03-07-2024,livelihood
+642,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,28-06-2024,livelihood
+644,DAY NULM INTERNSHIP AT WADAKKANCHERY MUNICIPALITY,Wadakkanchery Municipality,Trichar,Kerala,8000,Full Time,2 Months,1,05-07-2024,livelihood
+645,DAY NULM IMPACT STUDY ON NULM SMID COMPONENT,Chengannur Municipality,Alleppey,Kerala,8000,Full Time,2 Months,1,10-07-2024,research
+646,LIVELIHOOD AND SKILL DEVELOPMENT -TULIP,Thrissur Municipal Corporation,Thrissur,Kerala,8000,Full Time,2 Months,3,06-07-2024,capacity
+647,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Panoor Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,04-07-2024,livelihood
+648,SELF EMPLOYMENT PROGRAMME DAY NULM,Panoor Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,04-07-2024,livelihood
+650,DAY NULM - STREET VENDOR,Kottayam Municipality,Kottayam,Kerala,8000,Full Time,2 Months,1,07-07-2024,livelihood
+651,PRADHAN MANTRI AWAS YOJANA -PMAY,Kottayam Municipality,Kottayam,Kerala,8000,Full Time,2 Months,1,07-07-2024,livelihood
+653,"NULM INTERNSHIP - STUDY ON SMID, SEP & ESTP",MANANTHAVADY MUNICIPALITY,All,Kerala,0,Full Time,2 Months,2,04-07-2024,research
+655,NULM INTERNSHIP - KUDUMBASHREE AND NULM IN TRIVANDRUM CORPORATION,Thiruvananthapuram Corporation,Thiruvananthapuram,Kerala,8000,Full Time,2 Months,1,31-08-2024,livelihood
+656,DAY NULM IMPACT STUDY ON NULM SMID COMPONENT,MAVELIKARA MUNICIPALITY,Alleppey,Kerala,8000,Full Time,2 Months,1,10-07-2024,research
+657,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",KASARAGOD MUNICIPALITY,Kasaragod,Kerala,8000,Full Time,2 Months,3,31-07-2024,project-management
+658,PMSVANIDHI AND DAY NULM INTERN,KASARAGOD MUNICIPALITY,Kasaragod,Kerala,8000,Full Time,2 Months,3,12-07-2024,project-management
+659,PMSVANIDHI AND DAY NULM INTERN,Kanhangad Municipality,Kanhangad,Kerala,8000,Full Time,2 Months,3,12-07-2024,project-management
+661,SUPPORT TO URBAN STREET VENDORS,Taliparamba Municipality,Talipparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+662,SELF EMPLOYMENT PROGRAMME DAY NULM,Taliparamba Municipality,Talipparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+663,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Taliparamba Municipality,Talipparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+664,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,KOOTHUPARAMBA MUNICIPALITY,Kuttuparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+665,SUPPORT TO STREET VENDORS,KOOTHUPARAMBA MUNICIPALITY,Kuttuparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+666,SELF EMPLOYMENT PROGRAMME DAY NULM,KOOTHUPARAMBA MUNICIPALITY,Kuttuparamba,Kerala,8000,Full Time,2 Months,1,06-07-2024,livelihood
+667,NULM TULIP INTERN,Feroke Municipality,Calicut,Kerala,8000,Full Time,2 Months,3,31-07-2024,livelihood
+668,DAYNULM INTERN-KODUVALLY MUNICIPALITY,KODUVALLY MUNICIPALITY,Calicut,Kerala,8000,Full Time,2 Months,2,10-09-2024,livelihood
+669,DAY NULM IMPACT STUDY ON NULM SEP COMPONENT,MAVELIKARA MUNICIPALITY,Alleppey,Kerala,8000,Full Time,2 Months,1,10-07-2024,research
+670,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,04-07-2024,livelihood
+671,DAY NULM SUPPORT TO URBAN SREET VENDORS,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,04-07-2024,livelihood
+672,STREET VENDORS PAYYOLI ULB,Payyoli municipality,Calicut,Kerala,8000,Full Time,2 Months,1,26-07-2024,livelihood
+673,SOCIAL MEDIA HANDLING SUCCESS STORIES UNDER NULM PAYYOLI,Payyoli municipality,Calicut,Kerala,8000,Full Time,2 Months,1,27-07-2024,social-media
+674,"NULM TULIP INTERN- SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT, SELF EMPLOYEMENT PROGRAMME",Payyoli municipality,Calicut,Kerala,8000,Full Time,2 Months,1,25-07-2024,livelihood
+675,TULIP INTERNS UNDER DAY-NULM PROGRAMME,RAMANATTUKARA MUNCIPALITY,Calicut,Kerala,8000,Full Time,2 Months,3,31-10-2024,livelihood
+676,SMID - STUDY ON NHG - FORMATION AND REASONS FOR INACTIVE NHG,paravur municipality,Quilon,Kerala,8000,Full Time,2 Months,1,06-08-2024,research
+678,DAY-NULM INTERNSHIP -MUKKAM,MUKKAM MUNICIPALITY,Calicut,Kerala,8000,Full Time,2 Months,2,15-08-2024,livelihood
+679,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,PATHANAMTHITTA MUNICIPALITY,Pathanamthitta,Kerala,8000,Full Time,2 Months,1,09-07-2024,livelihood
+680,SELF EMPLOYMENT PROGRAMME DAY NULM,PATHANAMTHITTA MUNICIPALITY,Pathanamthitta,Kerala,8000,Full Time,2 Months,1,09-07-2024,livelihood
+682,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,05-07-2024,livelihood
+683,DAY NULM SUPPORT TO URBAN STREET VENDORS,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,05-07-2024,livelihood
+684,DAY NULM SELF EMPLOYMENT PROGRAMME,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,05-07-2024,livelihood
+685,DAY NULM SELF EMPLOYMENT PROGRAMME AND URBAN POOR,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,05-07-2024,livelihood
+686,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Vadakara municipality,Calicut,Kerala,8000,Full Time,2 Months,2,27-07-2024,livelihood
+687,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),Vadakara municipality,Calicut,Kerala,8000,Full Time,2 Months,1,27-07-2024,finance
+688,STUDY ON STREET VENDORS,Vadakara municipality,Calicut,Kerala,8000,Full Time,2 Months,1,27-07-2024,research
+689,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",Angamali Municipality,Angamali,Kerala,8000,Full Time,2 Months,3,06-08-2024,project-management
+690,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",HARIPAD MUNICIPALITY,Alleppey,Kerala,8000,Full Time,2 Months,3,31-08-2024,project-management
+691,NULM - SELF EMPLOYMENT PROGRAM AND ITS ROLE IN LIVELIHOOD PROMOTION,Kattappana Municipality,All,Kerala,8000,Full Time,2 Months,1,10-07-2024,livelihood
+692,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",Pandalam Municipality,Pathanamthitta,Kerala,8000,Full Time,2 Months,3,15-09-2024,project-management
+694,SOCIAL WORK INTERN,ASULMS NAGAON,Nagaon,Assam,0,Full Time,2 Months,1,08-07-2024,livelihood
+695,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,09-07-2024,livelihood
+697,SUPPORT TO STREET VENDORS,CITY MUNICIPAL COUNCIL JAMKHANDI,Jamkhandi,Karnataka,5000,Part Time,2 Months,3,09-07-2024,livelihood
+698,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),CITY MUNICIPAL COUNCIL JAMKHANDI,Jamkhandi,Karnataka,5000,Part Time,2 Months,4,09-07-2024,finance
+699,DAY NULM SELF EMPLOYMENT PROGRAMME,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,09-07-2024,livelihood
+700,SELF EMPLOYMENT PROGRAMME DAY NULM,Thalassery Municipality,Tellicherry,Kerala,8000,Full Time,2 Months,1,10-07-2024,livelihood
+701,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,09-07-2024,livelihood
+702,SELF EMPLOYMENT PROGRAMME,SULTHAN BATHERY MUNCIPALITY,Kalpatta,Kerala,8000,Full Time,2 Months,1,31-07-2024,livelihood
+703,SMID-A STUDY ON UTILISATION OF ADS RF AND NHG RF OF SULTHAN BATHERY MUNICIPALITY,SULTHAN BATHERY MUNCIPALITY,Kalpatta,Kerala,8000,Full Time,2 Months,1,31-07-2024,research
+704,DAYNULM INTERN,Town Municipal Council Kustagi,Kustagi,Karnataka,5000,Part Time,3 Months,1,11-07-2024,livelihood
+705,NULM SMID-SOCIAL MOBILIZATION AND INSTITUTION DEVELOPMENT,ETTUMANOOR MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,14-07-2024,livelihood
+706,NULM,ETTUMANOOR MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,14-07-2024,livelihood
+707,NULM - PMSVANIDHI,ETTUMANOOR MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,14-07-2024,project-management
+708,SUPPORT TO URBAN STREET VENDORS : SUSV NULM - KOYILANDY MUNICIPALITY,KOYILANDY MUNICIPALITY,Calicut,Kerala,8000,Full Time,2 Months,1,25-07-2024,project-management
+709,STREET VENDORS REHABILITATION - KOYILANDY ULB,KOYILANDY MUNICIPALITY,Calicut,Kerala,8000,Full Time,2 Months,1,25-07-2024,livelihood
+710,SOCIAL MEDIA HANDLING SUCCESS STORIES KUDUMBASHRE NULM KOYILANDY ULB,KOYILANDY MUNICIPALITY,Calicut,Kerala,8000,Full Time,2 Months,1,07-08-2024,social-media
+711,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",Alappuzha Municipality,Alappuzha,Kerala,8000,Full Time,2 Months,3,18-07-2024,project-management
+712,IMPACT STUDY OF NULM IN LIVELIHOOD SECTOR,Kozhikode Municipal Corporation,Calicut,Kerala,8000,Full Time,2 Months,2,20-07-2024,research
+713,SMID - STUDY ON NHG - FORMATION AND REASONS FOR INACTIVE NHG,KOTTARAKKARA MUNICIPALIY,Quilon,Kerala,8000,Full Time,2 Months,1,08-08-2024,research
+714,"SEP- MICRO ENTERPRISE FORMED USING NULM FUND, CEF & PMFME - PRESENT STATUS STUDY- KOTARAKKARA MUNICIPALITY",KOTTARAKKARA MUNICIPALIY,Quilon,Kerala,8000,Full Time,2 Months,1,03-08-2024,entrepreneurship
+715,SUSV- PMSVANIDHI LOAN IMPACT ON STREET VENDORS AND THEIR PRESENT STATUS- KOTARAKKARA MUNICIPALITY,KOTTARAKKARA MUNICIPALIY,Quilon,Kerala,8000,Full Time,2 Months,1,08-08-2024,project-management
+716,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Sreekandapuram municipality,Kannur,Kerala,8000,Full Time,2 Months,1,20-07-2024,livelihood
+717,PM SVANIDHI SOCIO ECONOMIC CHANGES IN STREET VENDORS,Sreekandapuram municipality,Kannur,Kerala,8000,Full Time,2 Months,1,20-07-2024,livelihood
+718,SELF EMPLOYMENT PROGRAMME DAY NULM,Sreekandapuram municipality,Kannur,Kerala,8000,Full Time,2 Months,1,20-07-2024,livelihood
+719,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Nileshwar Municipality,Kasaragod,Kerala,8000,Full Time,2 Months,2,29-07-2024,livelihood
+720,PM SVANIDHI INTERNSHIP,Town Municipal Council Terdal,Terdal,Karnataka,5000,Full Time,2 Months,5,20-07-2024,livelihood
+721,SELF EMPLOYMENT PROGRAMME : SEP NULM,Nileshwar Municipality,Kasaragod,Kerala,8000,Full Time,2 Months,1,22-07-2024,livelihood
+722,STREET VENDOR,Nileshwar Municipality,Kasaragod,Kerala,8000,Full Time,2 Months,1,22-07-2024,livelihood
+723,DAY -NULM,Town Municiple Council Harugeri,Harugeri,Karnataka,0,Full Time,8 Weeks,4,15-09-2024,livelihood
+724,"INTERN FOR URBAN LIVELIHOOD, ENTERPRISE DEVELOPMENT OF URBAN POOR","TOWN MUNICIPAL COUNCIL, SANKESHWAR",Sankeshwar,Karnataka,5000,Part Time,3 Months,1,15-07-2024,entrepreneurship
+725,DAYNULM INTERN,TP Sargur,Mysore,Karnataka,1667,Full Time,3 Months,1,15-07-2024,livelihood
+726,UTILISATION OF ADS- NHG REVOLVING FUND IN NHGS,Kalpetta Municipality,Kalpatta,Kerala,8000,Full Time,2 Months,1,17-07-2024,livelihood
+727,SELF EMPLOYMENT PROGRAMME,Kalpetta Municipality,Kalpatta,Kerala,8000,Full Time,2 Months,1,17-07-2024,livelihood
+729,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Kottayam Municipality,Kottayam,Kerala,8000,Full Time,2 Months,3,20-07-2024,livelihood
+730,DAY-NULM,Thrikkakara Municipality,Kochi,Kerala,8000,Full Time,2 Months,1,25-07-2024,livelihood
+731,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Panoor Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,25-07-2024,livelihood
+732,SELF EMPLOYMENT PROGRAMME DAY NULM,Panoor Municipality,Cannanore,Kerala,8000,Full Time,2 Months,1,25-07-2024,livelihood
+733,SUPPORT TO URBAN STREET VENDORS,Adoor Municipality,All,Kerala,8000,Full Time,2 Months,1,21-08-2024,livelihood
+735,"SEP- MICRO ENTERPRISE FORMED USING NULM FUND, CEF & PMFME - PRESENT STATUS STUDY- ADOOR MUNICIPALITY",Adoor Municipality,All,Kerala,8000,Full Time,2 Months,1,21-08-2024,entrepreneurship
+736,UTILISATION OF ADS- NHG REVOLVING FUND IN NHGS,Kalpetta Municipality,Kalpatta,Kerala,8000,Full Time,2 Months,1,20-07-2024,livelihood
+737,DEENDAYAL ANTYODAYA YOJANE NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Full Time,3 Months,5,26-07-2024,livelihood
+738,DEENDAYAL ANTYODAYA YOJANE NULM,TP Yelburga,Yelburga,Karnataka,1667,Full Time,3 Months,4,26-07-2024,livelihood
+739,SOCIAL EXPERT (DAY-NULM) JULY-2024,NAGPUR MUNICIPAL CORPORATION NAGPUR,Nagpur,Maharashtra,0,Full Time,6 Months,10,01-08-2024,livelihood
+740,DAY NULM SELF EMPLOYMENT PROGRAMME,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,30-07-2024,livelihood
+741,DAY NULM SUPPORT TO URBAN SREET VENDORS,Piravom Municipality,All,Kerala,0,Full Time,2 Months,1,30-07-2024,livelihood
+743,DAY - NULM SUPPORT TO URBAN STREET VENDORS,KOTHAMANGALAM MUNICIPALITY,Kochi,Kerala,0,Full Time,2 Months,1,25-07-2024,livelihood
+744,TRAINING OF SKILL DEVELOPMENT,Town Panchayat Tavaragera,Tavaragera,Karnataka,5000,Full Time,3 Months,5,06-08-2024,capacity
+745,SMID-A STUDY ON UTILISATION OF ADS RF AND NHG RF OF SULTHAN BATHERY MUNICIPALITY..,SULTHAN BATHERY MUNCIPALITY,Kalpatta,Kerala,8000,Full Time,2 Months,1,25-07-2024,research
+746,SMID- STUDY ON UTILISATION OF ADS AND NHG REVOLVING FUNDS,Kalpetta Municipality,Kalpatta,Kerala,8000,Full Time,2 Months,2,24-07-2024,research
+747,SELF EMPLOYMENT PROGRAMME DAY NULM,Kalpetta Municipality,Kalpatta,Kerala,8000,Full Time,2 Months,1,24-07-2024,livelihood
+748,DAY NULM IMPACT STUDY ON SELF EMPLOYMENT PROGRAM,Chengannur Municipality,Alleppey,Kerala,8000,Full Time,2 Months,1,28-07-2024,research
+749,INTERN FOR LIVELIHOOD AND SOCIAL ENTREPRENEURSHIP,Thrissur Municipal Corporation,Thrissur,Kerala,8000,Full Time,2 Months,2,28-07-2024,entrepreneurship
+750,SELF EMPLOYMENT PROGRAMME DAY NULM,Kollam Municipal Corporation,Kollam,Kerala,8000,Full Time,2 Months,1,05-08-2024,livelihood
+751,"TOWN VENDING COMMITTEE - CONSTITUTION, POWERS AND FUNCTIONS OF KOLLAM CORPORATION",Kollam Municipal Corporation,Kollam,Kerala,8000,Full Time,2 Months,1,05-08-2024,livelihood
+752,NULM - SELF EMPLOYMENT PROGRAM AND ITS ROLE IN LIVELIHOOD PROMOTION,Thodupuzha Municipality,Todupulai,Kerala,8000,Full Time,2 Months,1,15-10-2024,livelihood
+754,NULM- SOCIAL MOBILIZATION AND INSTITUTIONAL DEVELOPMENT COMPONENT IMPACT ON WOMEN EMPOWERMENT,Thodupuzha Municipality,Todupulai,Kerala,8000,Full Time,2 Months,1,27-09-2024,livelihood
+755,TULIP INTERSHIP ON NULM NORTH PARAVUR,North Paravur Municipality,Kochi,Kerala,8000,Full Time,2 Months,3,29-07-2024,livelihood
+756,NULM TULIP INTERN- SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,31-10-2024,livelihood
+757,DAY-NULM/PM SVANIDHI INTERN,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,31-10-2024,livelihood
+758,DAY NULM SELF EMPLOYMENT PROGRAMME,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,31-10-2024,livelihood
+759,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",TOWN MUNICIPAL COUNCIL Maski,Maski,Karnataka,5000,Full Time,8 Weeks,1,04-09-2024,project-management
+760,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",TOWN MUNICIPAL COUNCIL Maski,Maski,Karnataka,5000,Full Time,8 Weeks,2,03-09-2024,project-management
+761,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Kannur Municipal Corporation,Kannur,Kerala,8000,Full Time,2 Months,1,28-08-2024,livelihood
+762,STREET VENDOR,Kannur Municipal Corporation,Kannur,Kerala,8000,Full Time,2 Months,1,28-08-2024,livelihood
+763,SELF EMPLOYMENT PROGRAMME DAY NULM,Kannur Municipal Corporation,Kannur,Kerala,8000,Full Time,2 Months,1,28-08-2024,livelihood
+764,PM SVANIDHI,Guruvayur Municipality,Guruvayur,Kerala,8000,Full Time,2 Months,1,03-08-2024,livelihood
+766,KOLLAM CORPORATION - SMID -SUH - KARICODE THARVAD SHELTER,Kollam Municipal Corporation,Kollam,Kerala,8000,Full Time,2 Months,1,05-08-2024,livelihood
+767,PM SVANIDHI,Thalassery Municipality,Tellicherry,Kerala,8000,Full Time,2 Months,1,31-07-2024,livelihood
+768,DAY NULM AND PMSVANIDHI,Town Panchayat Alnavar,Dharwad,Karnataka,2500,Full Time,2 Months,3,30-07-2024,project-management
+771,PM SVANIDHI INTERNSHIP,CITY MUNICIPAL COUNCIL Gangavati,Gangavathi,Karnataka,5000,Full Time,3 Months,22,12-08-2024,livelihood
+772,DEENDAYAL ANTYODAYA YOJANE NULM,Town Municipal Council Kustagi,Kustagi,Karnataka,1667,Full Time,3 Months,2,09-08-2024,livelihood
+773,THE URBAN LEARNING INTERNSHIP PROGRAM (TULIP),TMC Guledgudda,Guledagudda,Karnataka,2500,Part Time,2 Months,5,16-08-2024,livelihood
+774,DAYNULM INTERN,Malegaon Municipal Corporation,Malegaon,Maharashtra,6000,Full Time,3 Months,1,19-08-2024,livelihood
+775,DEENADAYAL ANTODAYA YOJANA NATIONAL URBAN LIVELIHOOD MISSION DAY NULM,TP Yelburga,Yelburga,Karnataka,1667,Part Time,3 Months,4,20-08-2024,digital
+776,DAY NULM INTERNSHIP,Town Panchayat Tavaragera,Tavaragera,Karnataka,1667,Part Time,3 Months,5,23-08-2024,livelihood
+777,DEENADAYAL ANTODAYA YOJANA NATIONAL URBAN LIVELIHOOD MISSION DAY NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Full Time,3 Months,5,17-08-2024,digital
+778,DAY-NULM,Town Panchayat Alnavar,Dharwad,Karnataka,0,Full Time,3 Months,3,14-08-2024,livelihood
+779,DAY NULM,Town Panchayat Alnavar,Dharwad,Karnataka,2500,Full Time,3 Months,3,15-08-2024,livelihood
+780,INTERSHIP UNDER DAY NULM,"TOWN MUNICIPAL COUNCIL, HUKKERI",Belagavi,Karnataka,2500,Full Time,2 Months,7,12-09-2024,livelihood
+781,INTERSHIP UNDER DAY NULM,"TOWN MUNICIPAL COUNCIL, HUKKERI",Belagavi,Karnataka,2500,Full Time,2 Months,7,14-08-2024,livelihood
+782,DAY NULM AND PM SVANIDHI INTERNSHIP,TP Bhagyanagar,Bhagyanagar,Karnataka,1667,Part Time,3 Months,3,20-08-2024,livelihood
+783,NULM TULIP INTERN- SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Town Panchayath Nayakanahatti,Nayakanahatti,Karnataka,5000,Part Time,8 Months,1,20-08-2024,livelihood
+784,NULM - SOCIAL MOBILISATION AND INSTITUTION BUILDING,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,01-09-2024,livelihood
+785,NULM PM SVANIDHI INTERNSHIP,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,01-09-2024,livelihood
+786,SELF EMPLOYMENT PROGRAMME DAY NULM,Karunagapally Municipality,Karunagapalli,Kerala,8000,Full Time,2 Months,1,01-09-2024,livelihood
+787,4,Town Municipal Council Terdal,Terdal,Karnataka,5,Part Time,2 Months,5,17-08-2024,livelihood
+788,DAY NULM INTERN FOR SOCIAL MEDIA PROMOTION OF THE MISSION,Kaup TMC,Kaup,Karnataka,8333,Full Time,3 Months,5,31-08-2024,digital
+789,DAY-NULM/PM SVANIDHI INTERN,Town Municipal Council BasavanaBagewadi,BasavanaBagewadi,Karnataka,1667,Full Time,3 Months,3,08-10-2024,livelihood
+790,DAY-NULM/PM SVANIDHI INTERN,Town Panchayat Chadchan,Vijayapura,Karnataka,1667,Full Time,3 Months,1,07-09-2024,livelihood
+791,DAY NULM AND PMSVANIDHI,Town Panchayat Alnavar,Dharwad,Karnataka,2500,Full Time,3 Months,3,19-08-2024,project-management
+792,DAY-NULM/PM SVANIDHI INTERN,Town Panchayat Devarahipparagi,Vijapura,Karnataka,1667,Full Time,3 Months,1,05-11-2024,livelihood
+793,DAY-NULM/PM SVANIDHI INTERN,Town Municipal Council Indi,Indi,Karnataka,1667,Full Time,3 Months,4,17-09-2024,livelihood
+794,DAY-NULM/PM SVANIDHI INTERN,TOWN PANCHAYAT MANAGULI,Managuli,Karnataka,1667,Full Time,3 Months,2,07-09-2024,livelihood
+795,DAY-NULM/PM SVANIDHI INTERN,Deparment Directorate of Muncipal Admistration,Nalatawad,Karnataka,1667,Full Time,3 Months,1,07-11-2024,livelihood
+796,DAY-NULM/PM SVANIDHI INTERN,TMC SINDAGI,Sindagi,Karnataka,1667,Full Time,3 Months,4,14-10-2024,livelihood
+797,DAY-NULM/PM SVANIDHI INTERN,Town Municipal Council Talikote,Talikote,Karnataka,1667,Full Time,3 Months,2,21-09-2024,livelihood
+798,SMID-IMPACT OF ADS REVOLVING FUND IN ADS AND NHG ACTIVITIES.,Town Panchyath Jagalur,Jagalur,Karnataka,5000,Full Time,2 Months,2,27-08-2024,research
+799,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Full Time,8 Weeks,1,18-01-2025,project-management
+800,DAY-NULM/PM SVANIDHI INTERN,Town Panchayat Nidagundi,Nidagundi,Karnataka,1667,Full Time,3 Months,4,29-08-2024,livelihood
+801,DAY NULM INTERNSHIP,TOWN MUNICIPAL COUNCIL HUMNABAD,Humnabad,Karnataka,1500,Full Time,3 Months,5,28-08-2024,livelihood
+802,DAYNULM INTERN,TMC KUNIGAL,Kunigal,Karnataka,1666,Part Time,3 Months,1,21-08-2024,livelihood
+803,PM SVANIDHI INTERNSHIP,TMC KUNIGAL,Kunigal,Karnataka,1666,Part Time,3 Months,1,21-08-2024,livelihood
+804,SEP- STUDY ON MICRO ENTERPRISE FORMED UNDER NULM -SEP & PMFME -IMPACT ON THEIR LIVELIHOOD,TMC KUNIGAL,Kunigal,Karnataka,1666,Part Time,3 Months,1,21-08-2024,entrepreneurship
+805,DAY NULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,Karunagapally Municipality,Punalar,Kerala,8000,Full Time,2 Months,1,01-09-2024,livelihood
+806,PMSVANIDHI AND DAY NULM INTERN,PUNALUR MUNICIPALITY,Punalar,Kerala,8000,Full Time,2 Months,1,31-10-2024,project-management
+807,SEP- STUDY ON MICRO ENTERPRISE FORMED UNDER NULM -SEP & PMFME -IMPACT ON THEIR LIVELIHOOD,PUNALUR MUNICIPALITY,Punalar,Kerala,8000,Full Time,2 Months,1,31-10-2024,entrepreneurship
+808,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Town panchayath Kavital,Kavital,Karnataka,15000,Full Time,Months,3,22-08-2024,project-management
+809,CHIKKABALLAPUR CMC DAY-NULM TULIP,CITY MUNICIPAL COUNCIL CHICKBALLAPUR,Chikkaballapur,Karnataka,1666,Part Time,3 Months,7,22-08-2024,livelihood
+810,TULIP INTERNS UNDER DAY-NULM PROGRAMME,"CITY MUNICIPAL COUNCIL, MADIKERI",Madikeri,Karnataka,5000,Full Time,3 Months,2,30-09-2024,livelihood
+811,TULIP INTERN - DAYNULM SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT,"CITY MUNICIPAL COUNCIL, MADIKERI",Madikeri,Karnataka,5000,Part Time,3 Months,2,30-08-2024,livelihood
+812,PM SVANIDHI,"Town panchayath, Virajpet",Virajpet,Karnataka,3000,Full Time,12 Months,1,21-10-2024,livelihood
+813,DAYNULM -STREET VENDING,"CITY MUNICIPAL COUNCIL, MADIKERI",Madikeri,Karnataka,5000,Full Time,3 Months,3,30-08-2024,livelihood
+814,DAYNULM,Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Full Time,8 Weeks,1,21-11-2024,livelihood
+816,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,TMC Chikkanayakanahalli 21-08-2024 Tumkur Karnataka 1666.5 /month Immediately 3 Months 1,"817 DAY NULM Full Time TOWN PANCHAYATH, SOMWARPET 21-08-2024 Somwarpet",Karnataka,3000,Full Time,12 Months,1,11-10-2024,livelihood
+818,BAGEPALLI TMC DAY NULM TULIP,Municipal Admin,Bagepalli,Karnataka,1666,Full Time,3 Months,3,23-08-2024,livelihood
+819,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Town Panchayath Sirwar,Raichur,Karnataka,5000,Full Time,months,1,20-10-2024,project-management
+820,DAYNULM INTERNS,City Municipal Council,Hassan,Karnataka,1666,Full Time,3 Months,16,28-08-2024,livelihood
+821,GOURIBIDANUR CMC DAY-NULM TULIP PMS,CITY MUNICIPAL COUNCIL GOURIBIDANUR,Gowribdanpur,Karnataka,5000,Full Time,3 Months,6,12-09-2024,livelihood
+822,PM SVANIDHI INTERNSHIP,Vitla Town Panchayath,Vitla,Karnataka,2500,Part Time,2 Months,1,23-08-2024,livelihood
+823,SOCIAL WORK INTERN,"CITY MUNICIPAL COUNCIL, ARSIKERE",Arsikere,Karnataka,5000,Full Time,3 Months,4,26-08-2024,livelihood
+824,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Part Time,8 Weeks,1,23-08-2024,project-management
+825,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Part Time,8 Weeks,1,23-08-2024,livelihood
+826,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Tumakuru City Corporation,Tumkur,Karnataka,1666,Part Time,3 Months,7,30-08-2024,livelihood
+827,SUSV-IMPACT OF PMSVANIDHI LOAN IN STREET VENDORS LIVELIHOOD & IMPACT OF SUSV COMPONENT IN STREET VENDOR,Tumakuru City Corporation,Tumkur,Karnataka,1666,Part Time,3 Months,3,30-08-2024,project-management
+828,SHELTER FOR URBAN HOMELESS,Tumakuru City Corporation,Tumkur,Karnataka,1666,Part Time,3 Months,10,30-11-2024,livelihood
+829,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Koratagere tmc,Koratageri,Karnataka,1666,Part Time,3 Months,1,24-08-2024,livelihood
+830,DATA ENTRY INTERNS,TOWN MINICIPAL OFFICE KAMALAPURA,Hospet,Karnataka,5000,Full Time,3 Months,3,10-09-2024,livelihood
+831,SELF EMPLOYMENT PROGRAMME : SEP NULM,TMC Chikkanayakanahalli,Mudigere,Karnataka,1500,Full Time,3 Months,1,24-08-2024,livelihood
+832,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Town Panchayath Mudigere,Mudigere,Karnataka,1666,Full Time,3 Months,1,24-08-2024,livelihood
+833,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",Town panchayath Kavital,Kavital,Karnataka,3,Full Time,6 Months,1,06-09-2024,project-management
+834,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,Town Municipal Council Pavagada,Pavagada,Karnataka,1666,Part Time,3 Months,1,29-08-2024,livelihood
+835,SHG BANK LINKAGE,Town Municipal Council Pavagada,Pavagada,Karnataka,1666,Part Time,3 Months,1,29-08-2024,finance
+836,DAY NULM AND PM SVANIDHI INTERNSHIP KUSHTAGI,Town Municipal Council Kustagi,Kustagi,Karnataka,1667,Full Time,3 Months,7,06-09-2024,livelihood
+837,DAYNULM INTERN,Town Panchayat Tavaragera,Tavaragera,Karnataka,1667,Part Time,3 Months,3,10-09-2024,livelihood
+838,DAY NULM INTERSHIP,CMC Yadgiri,Yadgir,Karnataka,1666,Full Time,3 Months,10,24-09-2024,livelihood
+839,DEENADAYAL ANTODAYA YOJANA NATIONAL URBAN LIVELIHOOD MISSION DAY NULM,Town Panchayath Kanakagiri,Kanakagiri,Karnataka,1667,Part Time,3 Months,3,01-09-2024,digital
+840,NULM TULIP INTERN,City Municipal Council,Hassan,Karnataka,1666,Full Time,3 Months,16,28-08-2024,livelihood
+841,INTERNSHIP FOR PMSVANIDHI AND STREET VENDORS,CITY MUNICIPAL COUNCIL SIRA,Sira,Karnataka,0,Full Time,3 Months,10,04-10-2024,project-management
+842,DAY NULM AND PMSVANIDHI,City Municipal Council Shahabad,Shahabad,Karnataka,5000,Full Time,2 Months,10,18-10-2024,project-management
+843,DAY-NULM IMPACT STUDY ON SELF EPLOYMENT PROGRAMME AND LINKAGE LOAN SCHEMES,Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Part Time,8 Weeks,1,28-08-2024,research
+844,DAY NULM INTERNS,Town Municipal Council Chittaguppa,Chitguppa,Karnataka,1600,Full Time,3 Months,1,18-09-2024,livelihood
+845,PM SVANIDHI INTERNSHIP,Vitla Town Panchayath,Vitla,Karnataka,2500,Full Time,12 Months,1,31-08-2024,livelihood
+846,DAYNULM INTERN,CITY MUNICIPAL COUNCIL TIPTUR,Tiptur,Karnataka,6000,Full Time,6 Months,5,29-08-2024,livelihood
+847,INTERNSHIP UNDER DAY NULM,City Corporation,Davangere,Karnataka,5000,Full Time,2 Months,15,30-09-2024,livelihood
+848,NULM INTERN,City Municipal Council,Hassan,Karnataka,1666,Full Time,3 Months,16,28-08-2024,livelihood
+849,PM SVANIDHI INTERNSHIP,Vitla Town Panchayath,Vitla,Karnataka,2500,Part Time,12 Months,1,31-08-2024,livelihood
+850,SUPPORT TO URBAN STREET VENDORS,Town Panchayath Sirwar,Raichur,Karnataka,5000,Full Time,8 Weeks,1,29-08-2024,livelihood
+851,DAY NULM INTERNSHIP,Town Panchayath Narasimharajapura,Chickmagalur,Karnataka,1666,Full Time,3 Months,3,16-10-2024,livelihood
+852,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP & SUSV",CITY MUNICIPAL COUNCIL DODDABALLAPUR,Doddaballapur,Karnataka,1666,Full Time,3 Months,10,23-10-2024,project-management
+853,DAY NULM INTERNSHIP,CITY MUNICIPAL COUNCIL MANDYA,Mandya,Karnataka,1600,Full Time,3 Months,12,21-10-2024,livelihood
+854,DAY NULM INTERNSHIP,TMC Gurumatkal,Gurumatkal,Karnataka,1666,Full Time,3 Months,5,06-09-2024,livelihood
+855,DAY-NULM/PM SVANIDHI INTERN,Town Panchayat Tikota,Tikota,Karnataka,1667,Full Time,3 Months,2,07-09-2024,livelihood
+856,DAY NULM INTERNSHIP,TOWN PANCHAYATH HUNASAGI,Hunsagi,Karnataka,1666,Full Time,3 Months,3,10-10-2024,livelihood
+857,DAY NULM AND PMSVANIDHI,Town Panchayat Kalagi,Kalagi,Karnataka,0,Full Time,5 Months,3,10-09-2024,project-management
+858,DAY NULM SAKALESHPUR,TMC SAKLESHPURA,Sakleshpur,Karnataka,1666,Full Time,3 Months,2,31-08-2024,livelihood
+859,DAYNULM INTERN,TOWN PANCHAYAT CHINCHALI,Chinchali,Karnataka,15000,Full Time,12 Months,3,30-08-2024,livelihood
+860,DAYNULM INTERN,TMC Belur,Belur,Karnataka,1666,Part Time,3 Months,2,31-08-2024,livelihood
+861,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,Town Panchayath Sirwar,Raichur,Karnataka,5000,Part Time,8 Weeks,1,31-08-2024,livelihood
+862,TULIP INTERNS UNDER DAY-NULM PROGRAMME HNP,Town Municipal Council Holenarasipura,Holenarsipur,Karnataka,1666,Part Time,3 Months,1,31-08-2024,livelihood
+863,SELF HELP GROUP SEP SUSV SMID,TP Turuvekere,Turuvekere,Karnataka,1666,Full Time,3 Months,3,29-08-2024,project-management
+864,URBAN LEARNING INTERNSHIP PROGRAM,Town Municipal Council Afzalpur,Afzalpur,Karnataka,5000,Full Time,3 Months,5,05-09-2024,livelihood
+865,DAY NULM AND PMSVANIDHI,Town Municipal Council Mudgal,Mudgal,Karnataka,5000,Part Time,8 Weeks,1,29-08-2024,project-management
+866,DAY NULM INTERNSHIP,CMC Chamarajanagara,Chamrajnagar,Karnataka,1666,Part Time,3 Months,8,26-09-2024,livelihood
+867,DAY-NULM TULIP,Municipal Admin,Bagepalli,Karnataka,10000,Full Time,3 Months,2,29-08-2024,livelihood
+868,GAIN HANDS ON LEARNING IN DIVERSE GOVERMENT PROJECTS MONITERING NETWORKING AND EXPOSERE TO STUDENTS,TOWN MUNICIPAL COUNCIL BAILHONGAL,Bailhongal,Karnataka,1650,Full Time,3 Months,5,07-02-2025,livelihood
+869,STUDY UNDER DAYNULM,CITY MUNICIPAL COUNCIL SIRA,Sira,Karnataka,5000,Part Time,3 Months,6,04-09-2024,livelihood
+870,DAY NULM AND PMSVANIDHI,Mangaluru City Corporation,Mangalore,Karnataka,2500,Part Time,2 Months,14,18-09-2024,project-management
+871,DAY NULM AND PM SVANIDHI INTERNSHIP,TMC Navalgund,Navalgund,Karnataka,1666,Part Time,3 Months,3,09-09-2024,livelihood
+872,DAY NULM INTERNSHIP,TOWN MUNCIPAL KAKKERA,Kakkera,Karnataka,1666,Full Time,3 Months,5,01-10-2024,livelihood
+873,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,TOWN MUNCIPAL COUNCIL MADHUGIRI,Madhugiri,Karnataka,1666,Part Time,3 Months,1,30-08-2024,livelihood
+874,SUSV-IMPACT OF PMSVANIDHI LOAN IN STREET VENDORS LIVELIHOOD & IMPACT OF SUSV COMPONENT IN STREET VENDOR,TOWN MUNCIPAL COUNCIL MADHUGIRI,Madhugiri,Karnataka,1666,Part Time,3 Months,1,30-08-2024,project-management
+875,DAYNULM INTERNS,Ullal CMC,Mangalore,Karnataka,2500,Part Time,2 Months,1,30-08-2024,livelihood
+876,"DAY NULM IMPACT STUDY ON SMID, SEP, EST&P, SUSV AND SUH PROGRAMME",TOWN PANCHAYATH SRINGERI,T. Narsipur,Karnataka,0,Part Time,3 Months,1,30-11-2024,project-management
+877,DAY-NULM/PM SVANIDHI INTERN,TMC CHITTAPUR,Chatapur,Karnataka,0,Full Time,3 Months,5,04-10-2024,livelihood
+878,SUPPORT TO URBAN STREET VENDORS : SUSV NULM,TP GUBBI,Gubbi,Karnataka,1666,Full Time,3 Months,1,31-08-2024,project-management
+879,DAY NULM AND PMSVANIDHI,TOWN PANCHAYATH HANUR,Hannur,Karnataka,1666,Full Time,12 Weeks,1,25-09-2024,project-management
+880,DAY-NULM/PM SVANIDHI INTERN,Town Panchayat Almel,Almel,Karnataka,1667,Full Time,3 Months,2,08-11-2024,livelihood
+881,DAY NULM AND PMSVANIDHI,TMC Wadi,Kalburgi,Karnataka,0,Full Time,3 Months,8,07-09-2024,project-management
+882,STORIES COLLECTION ON PM SVANIDHI,TP Turuvekere,Turuvekere,Karnataka,1666,Part Time,3 Months,1,31-08-2024,livelihood
+884,THE URBAN LEARNING INTERNSHIP PROGRAMME (TULIP),"TOWN PANCHAYATH, KUSHALNAGAR",Kushalnagara,Karnataka,4000,Part Time,12 Months,1,09-09-2024,livelihood
+885,THE URBAN LEARNING INTERNSHIP PROGRAMME (TULIP),"TOWN PANCHAYATH, KUSHALNAGAR",Kushalnagara,Karnataka,4000,Part Time,12 Months,1,09-09-2024,livelihood
+886,DAY NULM INTERNS 2,City Corporation Vijayapura,Bijapur,Karnataka,1667,Full Time,3 Months,28,04-09-2024,livelihood
+887,TRAINING OF SKILL DEVELOPMENT,TOWN MUNCIPAL COUNCIL Mudalgi,Mudalgi,Karnataka,5000,Full Time,3 Months,5,15-10-2024,capacity
+888,DAY-NULM/PM SVANIDHI INTERN,"CITY MUNICIPAL COUNCIL, MADIKERI",Madikeri,Karnataka,5000,Full Time,3 Months,4,30-09-2024,livelihood
+889,DAY -NULM,Town panchayath Kavital,Kavital,Karnataka,5000,Full Time,8 Weeks,1,05-09-2024,livelihood
+891,DAY NULM INTERNSHIP,CITY MUNCIPAL COUNCIL SHORAPUR,Shorapur,Karnataka,1666,Full Time,3 Months,10,03-10-2024,livelihood
+892,DAY NULM INTERNSHIP,City Municipal Council Shahapur,Shahapur,Karnataka,1666,Full Time,3 Months,10,07-10-2024,livelihood
+893,SOCIAL MOBILISATION AND INSTITUTIONAL DEVELOPMENT : SM&ID NULM,CHANGANASSERY MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,04-09-2024,livelihood
+894,SELF EMPLOYMENT PROGRAMME DAY NULM,CHANGANASSERY MUNICIPALITY,Kottayam,Kerala,8000,Full Time,2 Months,1,04-09-2024,livelihood
+895,SELF EMPLOYMENT PROGRAMME DAY NULM,Thiruvalla,Tiruvalla,Kerala,8000,Full Time,2 Months,1,05-09-2024,livelihood
+896,THE URBAN LEARNING INTERNSHIP PROGRAM (TULIP),TOWN MUNICIPAL COUNCIL SAUNDATTI,Belgaum,Karnataka,1670,Full Time,3 Months,2,10-09-2024,livelihood
+897,THE URBAN LEARNING INTERNSHIP PROGRAM (TULIP),TOWN MUNICIPAL COUNCIL SAUNDATTI,Belgaum,Karnataka,1670,Part Time,3 Months,1,10-09-2024,livelihood
+898,"DAY NULM IMPACT STUDY ON CITY LEVEL INTERVENTION ON SMID, SEP, SUSV & SUH",City Municipal Council Basavakalyan,Basavakalyan,Karnataka,1600,Full Time,5 Months,4,13-09-2024,project-management
+899,DAY NULM INTERNSHIP,Town Panchayat Aurad,Aurad,Karnataka,1600,Full Time,3 Months,2,13-09-2024,livelihood
+900,DAY NULM INTERSHIP,Town Municipal Council Hallikhed B,Homnabad,Karnataka,1500,Full Time,3 Months,2,05-09-2024,livelihood
+901,DAY-NULM/PM SVANIDHI INTERN,TOWN PANCHAYAT BABALESHWAR,Vijayapura (Bijapur),Karnataka,1667,Full Time,3 Months,2,10-10-2024,livelihood
+902,DAY-NULM/PM SVANIDHI INTERN,Deparment Directorate of Muncipal Admistration,Kolhar,Karnataka,1667,Full Time,3 Months,2,30-11-2024,livelihood
+903,DAY NULM INTERNSHIP,"TOWN MUNICIPAL COUNCIL, MANVI",Manvi,Karnataka,1666,Full Time,3 Months,8,11-09-2024,livelihood
+904,PMFME AND IEC,Town Panchayat Mundgod,Mundgod,Karnataka,1666,Full Time,3 Months,2,06-09-2024,livelihood
+905,BAGEPALLI TMC DAY NULM TULIP PM,Municipal Admin,Bagepalli,Karnataka,5000,Part Time,3 Months,3,06-09-2024,livelihood
+906,CHIKKABALLAPUR CMC DAY-NULM TULIP PMS,CITY MUNICIPAL COUNCIL CHICKBALLAPUR,Chikkaballapur,Karnataka,5000,Part Time,3 Months,7,09-09-2024,livelihood
+909,ENGAGEMENT OF INTERNS UNDER DAY-NULM,TOWN MUNICIPAL COUNCIL Sadalga,Sadalga,Karnataka,1650,Part Time,3 Months,5,13-09-2024,livelihood
+910,SOCIAL MOBILISATION AND INFRASTRUCTIURE DEVELOPMENT,CITY MUNICIPAL COUNCIL RANEBENNUR,Ranebennur,Karnataka,1666,Full Time,3 Months,2,30-11-2024,livelihood
+911,DAY NULM INTERNS,TMC LINGASUGUR,Lingsugar,Karnataka,1600,Full Time,5 Months,8,20-09-2024,livelihood
+912,GUDIBANDE TP DAY-NULM TULIP,TOWN PANCHAYATH,Gudibande,Karnataka,5000,Part Time,3 Months,1,10-09-2024,livelihood
+913,DAY NULM AND PMSVANIDHI,TMC Wadi,Kalburgi,Karnataka,0,Full Time,3 Months,8,21-09-2024,project-management
+914,DAY NULM & PM SVANIDHI,Town Panchayat Honnavar,Honnavar,Karnataka,1500,Full Time,3 Months,3,20-09-2024,livelihood
+915,DAY NULM CHIKKABALLAPUR CMC 7,CITY MUNICIPAL COUNCIL CHICKBALLAPUR,Chikkaballapur,Karnataka,5000,Part Time,3 Months,7,11-09-2024,livelihood
+916,SUSV- PMSVANIDHI LOAN IMPACT ON STREET VENDORS AND THEIR PRESENT STATUS- TUMKUR CITY CORPORATION,Tumakuru City Corporation,Tumkur,Karnataka,1666,Part Time,3 Months,5,30-09-2024,project-management
+917,DAY NULM INTERNS,Town Municipal Council Krishnarajapete,Krishnarajapete,Karnataka,1600,Full Time,3 Months,3,27-09-2024,livelihood
+918,DAY NULM INTERNS,TMC Maddur,Mandya,Karnataka,1600,Part Time,3 Months,3,25-09-2024,livelihood
+919,DAY NULM INTERNS,TMC Srirangapatna,Srirangapatna,Karnataka,1600,Part Time,3 Months,3,25-09-2024,livelihood
+920,DAY NULM AND PM SVANIDHI INTERNSHIP,TMC Navalgund,Navalgund,Karnataka,1666,Full Time,3 Months,3,17-09-2024,livelihood
+921,DAY NULM INTERNSHIP,TMC NAGAMANGALA,Mandya,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+922,DAY NULM AND PMSVANIDHI,CITY MUNICIPAL COUNCIL BIDAR,Bidar,Karnataka,1600,Part Time,3 Months,16,25-09-2024,project-management
+923,DAY NULM INTERNSHIP,TMC NAGAMANGALA,Mandya,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+924,DAY NULM INTERNSHIP,TMC NAGAMANGALA,Mandya,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+926,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,TOWN MUNICIPAL COUNCIL PANDAVAPURA,Pandavapura,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+927,DAY NULM ENTERPRENEURSHIP DEVELOPMENT,TOWN MUNICIPAL COUNCIL PANDAVAPURA,Pandavapura,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+928,DAY NULM INTERNS,TMC MALAVALLI,Malavalli,Karnataka,1600,Part Time,3 Months,3,26-09-2024,livelihood
+929,INTERNSHIP FOR DEGREE STUDENTS UNDER DAYNULM,CITY MUNICIPAL COUNCIL,Ramanagara,Karnataka,5000,Part Time,3 Months,4,19-09-2024,livelihood
+930,NULM INTERNSHIP,"Town Municipal Council, Bidadi",Bidadi,Karnataka,5000,Full Time,3 Months,5,19-09-2024,livelihood
+931,DAY NULM AND PMSVANIDHI,TMC Malur,Malur,Karnataka,1650,Full Time,3 Months,3,13-09-2024,project-management
+932,DAY NULM INTERNS,TOWN MUNICIPAL COUNCIL BHALKI,Bhalki,Karnataka,1600,Full Time,3 Months,6,30-09-2024,livelihood
+933,SHIDLAGHATTA CMC DAY NULM INTERNSHIP,CMC Sidlaghatta,Sidlaghatta,Karnataka,5000,Part Time,3 Months,6,17-09-2024,livelihood
+934,STUDY AND INTENSHIP OF THE DAYNULM SECTION,TOWN MUNCIPAL COUNCIL Malebenneru,Malebennuru,Karnataka,5000,Part Time,2 Months,5,30-09-2024,livelihood
+935,EFFECTIVENESS OF SHELTER FOR URBAN HOMELESS,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,3 Months,10,15-09-2024,livelihood
+936,PMSVANIDHI AND DAYNULM INTERN,Hubballi Dharwad Municipal Corporation,Hubli,Karnataka,1500,Part Time,3 Months,15,19-09-2024,project-management
+937,DAY-NULM,TOWN PANCHAYAT TURVIHAL,Turvihal,Karnataka,5000,Part Time,8 Weeks,1,30-09-2024,livelihood
+938,DAY-NULM,TOWN PANCHAYATH BALAGANUR,Balaganur,Karnataka,5000,Part Time,8 Weeks,1,30-09-2024,livelihood
+939,DAY NULM,"TOWN MUNICIPAL COUNCIL, MANVI",Manvi,Karnataka,5000,Part Time,3 Months,1,17-09-2024,livelihood
+940,SHELTER FOR URBAN HOMELESS,city Municipal council chintamani,Chintamani,Karnataka,5000,Part Time,3 Months,3,21-09-2024,livelihood
+941,SELF EMPLOYMENT PROGRAMME (INDIVIDUAL AND SHG BANK LINKAGE),city Municipal council chintamani,Chintamani,Karnataka,5000,Part Time,3 Months,2,21-09-2024,finance
+942,DAYNULM INTERN,Town Panchayath Belluru,Mandya,Karnataka,1600,Part Time,3 Months,1,27-09-2024,livelihood
+943,DAY NULM INTERN,Attingal Municipality,Attingal,Kerala,8000,Full Time,2 Months,2,22-09-2024,livelihood
+944,SVANIDHI SE SAMRUDDHI,TOWN PANCHAYATH BALAGANUR,Balaganur,Karnataka,5000,Part Time,8 Weeks,1,30-09-2024,livelihood
+945,ASSIST IN DAY NULM WORK,TOWN PANCHAYAT TURVIHAL,Turvihal,Karnataka,5000,Full Time,8 Weeks,1,26-09-2024,livelihood
+946,DAY-NULM/PM SVANIDHI INTERN,Mangaluru City Corporation,Mangalore,Karnataka,2500,Part Time,2 Months,14,30-09-2024,livelihood
+947,DAY NULM AND PMSVANIDHI,TOWN PANCHAYAT KALAGHATAGI,Kalghatagi,Karnataka,5000,Full Time,3 Months,3,21-09-2024,project-management
+948,DAY NULM AND PMSVANIDHI,CMC Karwar,Karwar,Karnataka,1600,Full Time,3 Months,4,25-11-2024,project-management
+949,DAY NULM AND PMSVANIDHI,"CITY MUNICIPAL COUNCIL, MADIKERI",Madikeri,Karnataka,1600,Part Time,2 Months,2,29-09-2024,project-management
+950,DAY-NULM WEBSITE DESIGN WITH INTERACTIVE DASHBOARD & MOBILE APPLICATION DEVELOPMENT,TOWN MUNICIPAL COUNCIL BHALKI,Bhalki,Karnataka,1600,Part Time,3 Months,5,23-09-2024,digital
+951,DEENDAYAL ANTYODAYA YOJANE NULM,TOWN MUNICIPAL COUNCIL BHALKI,Bhalki,Karnataka,1600,Full Time,3 Months,5,23-09-2024,livelihood
+952,DAY-NULM,"TOWN MUNICIPAL COUNCIL, MANVI",Manvi,Karnataka,5000,Part Time,3 Months,1,24-09-2024,livelihood
+953,DAY NULM AND PMSVANIDHI,Ullal CMC,Mangalore,Karnataka,2500,Part Time,2 Months,1,26-09-2024,project-management
+954,DAY-NULM,Town Panchayath Vemagal-Kurugal,Kolar,Karnataka,1666,Full Time,3 Months,1,30-09-2024,livelihood
+955,DAY NULM AND PMSVANIDHI,Ullal CMC,Mangalore,Karnataka,2500,Part Time,2 Months,1,03-10-2024,project-management
+956,DEENADAYAL ANTODAYA YOJANA NATIONAL URBAN LIVELIHOOD MISSION DAY NULM,CMC Kolar,Kolar,Karnataka,3332,Full Time,3 Months,2,07-10-2024,digital
+957,DAY-NULM,State Urban Development Agency,All,Nagaland,10000,Full Time,3 Months,5,10-10-2024,livelihood
+958,NULM TULIP INTERN,IRITTY MUNICIPALITY,Cannanore,Kerala,8000,Full Time,2 Months,2,05-10-2024,livelihood
+959,SKILL AND CAPACITY DEVELOPMENT INTERNSHIP,TOWN PANCHAYAT TURVIHAL,Turvihal,Karnataka,5000,Full Time,8 Weeks,2,07-10-2024,capacity
+960,DAY-NULM,TOWN MUNICIPAL COUNCIL DEVADURGA,Raichur,Karnataka,5000,Part Time,8 Weeks,1,15-10-2024,livelihood
+961,DAYNULM- MOBILE APPLICATION ANDROID DEVELOPER,CITY MUNICIPAL COUNCIL SINDHANUR,Sindhanur,Karnataka,5000,Part Time,8 Weeks,1,15-10-2024,digital
+962,1. COMMUNICATIONS INTERNS FOR SWACHH BHARAT MISSION URBAN,CITY MUNICIPAL COUNCIL SINDHANUR,Sindhanur,Karnataka,5000,Part Time,8 Weeks,1,05-10-2024,digital
+963,PM SVANIDHI SOCIO ECONOMIC SURVEY,Town Panchayat Honnavar,Honnavar,Karnataka,1500,Part Time,3 Months,3,04-10-2024,livelihood
+964,PMSVANIDHI AND DAYNULM INTERN,Town Panchayat Honnavar,Honnavar,Karnataka,1500,Part Time,3 Months,3,04-10-2024,project-management
+968,DAY-NULM,Town Panchayat Jali,Bhatkal,Karnataka,1600,Part Time,3 Months,1,10-10-2024,livelihood
+969,DAY NULM AND PMSVANIDHI,GADAG BETGAERI CITY MUNICIPAL COUNCIL,Gadag,Karnataka,1666,Full Time,3 Months,15,10-10-2024,project-management
+970,NULM TULIP INTERN,IRITTY MUNICIPALITY,Cannanore,Kerala,8000,Full Time,2 Months,2,08-10-2024,livelihood
+971,STUDY ON SMID SHG S ALF CLF AND MICRO ENTREPRENEURSHIP,UDUPI CMC,Udipi,Karnataka,2500,Full Time,2 Months,9,29-11-2024,entrepreneurship
+972,TULIP INTERNS UNDER DAY-NULM PROGRAMME,CHIEF OFFICER TOWN PANCHAYATH NAREGAL,Gadag,Karnataka,1666,Full Time,03 Months,2,10-10-2024,livelihood
+973,TRAINING OF SKILL DEVELOPMENT,TOWN MUNCIPAL COUNCIL Mudalgi,Mudalgi,Karnataka,5000,Part Time,5 Months,5,10-10-2024,capacity
+974,DAY NULM INTERNSHIP NAREGAL TP,CHIEF OFFICER TOWN PANCHAYATH NAREGAL,Gadag,Karnataka,0,Full Time,3 Months,2,13-10-2024,livelihood
+975,DAY-NULM/PM SVANIDHI INTERN,CMC Karwar,Karwar,Karnataka,1600,Part Time,3 Months,4,09-10-2024,livelihood
+976,DAY NULM AND PMSVANIDHI,Town Panchayat Honnavar,Honnavar,Karnataka,1500,Part Time,3 Months,3,10-10-2024,project-management
+977,DAY NULM,TPC Shirahatti 08-10-2024 Shirahatti Karnataka 1666.6 /month Immediately 3 Months 2,978 DAYNULM INTERN Full Time Bajape Town Panchayath 09-10-2024 Mangalore,Karnataka,2500,Full Time,2 Months,2,31-10-2024,livelihood
+979,DAYNULM INTERN,CITY MUNICIPAL COUNCIL BIDAR,Bidar,Karnataka,1600,Part Time,3 Months,16,25-10-2024,livelihood
+980,DAY-NULM,Town Panchayath Vemagal-Kurugal,Kolar,Karnataka,1660,Full Time,3 Months,2,17-10-2024,livelihood
+981,DAYNULM INTERNS,Town Panchayath Vemagal-Kurugal,Kolar,Karnataka,1660,Part Time,3 Months,2,21-10-2024,livelihood
+982,PM SVANIDHI INTERNSHIP,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Full Time,2 Months,15,15-10-2024,livelihood
+983,SHG BANK LINKAGE,Town Municipal Council Soraba,Sorab,Karnataka,5000,Part Time,3 Months,2,31-10-2024,finance
+984,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,TMC Byadgi,Byadgi,Karnataka,2500,Full Time,3 Months,1,30-10-2024,livelihood
+986,DAY NULM INTERNS,Madanayakanahalli,Bangalore,Karnataka,1600,Part Time,3 Months,3,19-10-2024,livelihood
+987,THE URBAN LEARNING INTERNSHIP PROGRAM (TULIP),GADAG BETGAERI CITY MUNICIPAL COUNCIL,Gadag,Karnataka,1666,Part Time,3 Months,15,18-10-2024,livelihood
+988,DAY NULM INTERNS,"TOWN MUNICIPAL COUNCIL, SANKESHWAR",Sankeshwar,Karnataka,5000,Full Time,3 Months,2,30-10-2024,livelihood
+989,DAY-NULM AND PMSVANIDHI,TOWN MUNICIPAL COUNCIL KUMTA,Kumta,Karnataka,0,Full Time,3 Months,1,23-10-2024,project-management
+990,PM SVANIDHI INTERNSHIP,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,3 Months,15,21-10-2024,livelihood
+991,DAY NULM INTERNSHIP,TOWN MUNCIPAL COUNCIL KEMBHAVI,Kembhavi,Karnataka,1666,Full Time,3 Months,7,07-11-2024,livelihood
+992,PM SVANIDHI INTERNSHIP,BRUHAT BENGALURU MAHANAGARA PALIKE,Bangalore Urban,Karnataka,5000,Part Time,3 Months,15,25-10-2024,livelihood
+993,PMFME AND IEC,CITY MUNICIPAL COUNCIL RANEBENNUR,Ranebennur,Karnataka,1666,Full Time,3 Months,1,30-11-2024,livelihood
+994,STUDY ON URBAN SHELTER HOMES - NULM,CITY MUNICIPAL COUNCIL RANEBENNUR,Ranebennur,Karnataka,1666,Full Time,3 Months,1,30-11-2024,research
+995,SUPPORT TO URBAN STREET VENDORS,CITY MUNICIPAL COUNCIL RANEBENNUR,Ranebennur,Karnataka,1666,Full Time,3 Months,2,30-11-2024,livelihood
+996,DAY-NULM/PM SVANIDHI INTERN,Mangaluru City Corporation,Mangalore,Karnataka,2500,Part Time,2 Months,14,08-11-2024,livelihood
+997,DAY-NULM/PM SVANIDHI INTERN,Kadaba Town Panchayath,Puttur,Karnataka,2500,Part Time,2 Months,3,08-11-2024,livelihood
+999,IMPROVED LIFE STYLE OF MEMBERS THROUGH SELF HELP GROUPS,City Municipal Council Haveri,Haveri,Karnataka,2500,Part Time,3 Months,1,31-10-2024,livelihood
+11972,MONTH INTERNSHIP IN SWATCHH BHARAT MISSION IN SITAPUR,Nagar Palika Parishad Sitapur,Sitapur,Uttar Pradesh,0,Part Time,2 Months,10,06-05-2023,digital
+16532,MONTEH INTERNSHIP UNDER SBM IN NPP MAHMUDABAD DISTRICT SITAPUR,NAGAR PALIKA PARISHAD MAHMUDABAD SITAPUR,Sitapur,Uttar Pradesh,0,Part Time,2 Months,5,17-05-2023,livelihood
+16592,MONTH INTERNSHIP IN SWATCHH BHARAT MISSION IN MISHRIKH,Nagar Palika Parishad Mishrikh,Misrikh,Uttar Pradesh,0,Part Time,2 Months,5,20-05-2023,digital
+18882,MONTH INTERNSHIP IN SWATCHH BHARAT MISSION IN RAJKOT,Rajkot Smart City Development Limited,Rajkot,Gujarat,0,Full Time,2 Months,11,22-05-2023,digital
+21892,MONTH INTERNSHIP FOR SWACHH BHARAT MISSION,Nagar Palika Parishad Khairabad,Sitapur,Uttar Pradesh,0,Part Time,2 Months,4,30-05-2023,digital

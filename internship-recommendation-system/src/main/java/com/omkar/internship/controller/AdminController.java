@@ -26,6 +26,12 @@ public class AdminController {
         return studentProfileService.getAllProfiles();
     }
 
+    @GetMapping("/student-profiles/count")
+    @PreAuthorize("hasRole('ADMIN')")
+    public long countAllStudentProfiles() {
+        return studentProfileService.countProfiles();
+    }
+
     @GetMapping("/internships")
     @PreAuthorize("hasRole('ADMIN')")
     public List<InternshipResponse> getAllInternships() {

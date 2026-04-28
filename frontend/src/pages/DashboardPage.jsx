@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import {
   getCurrentCompany,
   getCurrentStudentProfile,
-  getInternships,
+  getInternshipsCount,
   getRecommendations,
-  getAdminStudentProfiles
+  getAdminStudentProfilesCount
 } from '../api.js';
 import { useAuth } from '../auth.jsx';
 
@@ -63,7 +63,7 @@ function DashboardPage() {
       let resolvedStudentProfileId = workspace.studentProfileId;
       let resolvedCompanyId = workspace.companyId;
 
-      if (auth.user.role === 'STUDENT' || auth.user.role === 'ADMIN') {
+      if (auth.user.role === 'STUDENT') {
         try {
           const currentProfile = await getCurrentStudentProfile(auth.token);
           resolvedStudentProfileId = currentProfile.id;
@@ -99,23 +99,27 @@ function DashboardPage() {
         }
       }
 
-      try {
-        const internships = await getInternships(auth.token);
-        nextMetrics.internshipsCount = Array.isArray(internships) ? internships.length : 0;
-      } catch {
-        nextMetrics.internshipsCount = null;
-      }
+      const metricTasks = [
+        getInternshipsCount(auth.token)
+      ];
 
       if (auth.user.role === 'ADMIN') {
-        try {
-          const profiles = await getAdminStudentProfiles(auth.token);
-          nextMetrics.adminProfilesCount = Array.isArray(profiles) ? profiles.length : 0;
-        } catch {
-          nextMetrics.adminProfilesCount = null;
-        }
+        metricTasks.push(getAdminStudentProfilesCount(auth.token));
       }
 
-      if (resolvedStudentProfileId) {
+      const metricResults = await Promise.allSettled(metricTasks);
+
+      nextMetrics.internshipsCount = metricResults[0].status === 'fulfilled'
+        ? metricResults[0].value
+        : null;
+
+      if (auth.user.role === 'ADMIN') {
+        nextMetrics.adminProfilesCount = metricResults[1]?.status === 'fulfilled'
+          ? metricResults[1].value
+          : null;
+      }
+
+      if (auth.user.role === 'STUDENT' && resolvedStudentProfileId) {
         try {
           const recommendations = await getRecommendations(auth.token, resolvedStudentProfileId).catch(() => []);
 
@@ -126,6 +130,10 @@ function DashboardPage() {
           nextMetrics.applicationsCount = null;
           nextMetrics.recommendationsCount = null;
         }
+      }
+
+      if (auth.user.role === 'COMPANY') {
+        nextMetrics.profileState = resolvedCompanyId ? 'Live' : 'Not created';
       }
 
       if (isActive) {

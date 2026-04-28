@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useAuth } from '../auth.jsx';
-import { createInternship, getInternships, importInternshipsCsv } from '../api.js';
+import { createInternship, importInternshipsCsv, searchInternships } from '../api.js';
 import FormMessage from '../components/FormMessage.jsx';
 
 const initialForm = {
@@ -19,6 +19,9 @@ function InternshipsPage() {
     companyId: workspace.companyId || ''
   }));
   const [internships, setInternships] = useState([]);
+  const [totalInternships, setTotalInternships] = useState(0);
+  const [hasNextPage, setHasNextPage] = useState(false);
+  const [page, setPage] = useState(0);
   const [activeTab, setActiveTab] = useState('browse'); // 'browse' | 'create'
   const [filters, setFilters] = useState({
     location: '',
@@ -36,6 +39,16 @@ function InternshipsPage() {
   const [uploadSuccess, setUploadSuccess] = useState('');
   const [selectedInternship, setSelectedInternship] = useState(null);
   const isAdmin = auth.user.role === 'ADMIN';
+  const normalizedFilters = useMemo(
+    () => ({
+      search: filters.search.trim(),
+      location: filters.location.trim(),
+      minStipend: filters.minStipend.trim(),
+      company: filters.company.trim()
+    }),
+    [filters]
+  );
+  const remainingCount = Math.max(totalInternships - internships.length, 0);
 
   useEffect(() => {
     setForm((current) => ({
@@ -44,13 +57,20 @@ function InternshipsPage() {
     }));
   }, [workspace.companyId]);
 
-  async function loadInternships() {
+  async function loadInternships(nextPage = 0, append = false) {
     setLoading(true);
     setError('');
 
     try {
-      const response = await getInternships(auth.token);
-      setInternships(response);
+      const response = await searchInternships(auth.token, {
+        ...normalizedFilters,
+        page: nextPage,
+        size: 18
+      });
+      setInternships((current) => (append ? [...current, ...response.items] : response.items));
+      setTotalInternships(response.total);
+      setHasNextPage(response.hasNext);
+      setPage(response.page);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -59,8 +79,16 @@ function InternshipsPage() {
   }
 
   useEffect(() => {
-    loadInternships();
-  }, []);
+    if (activeTab !== 'browse') {
+      return undefined;
+    }
+
+    const timeoutId = window.setTimeout(() => {
+      loadInternships(0, false);
+    }, 250);
+
+    return () => window.clearTimeout(timeoutId);
+  }, [activeTab, normalizedFilters.search, normalizedFilters.location, normalizedFilters.minStipend, normalizedFilters.company]);
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -86,7 +114,7 @@ function InternshipsPage() {
         ...initialForm,
         companyId: form.companyId
       });
-      await loadInternships();
+      await loadInternships(0, false);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -112,12 +140,19 @@ function InternshipsPage() {
         `Imported ${response.importedCount} internship(s) and skipped ${response.skippedCount} duplicate or incomplete row(s).`
       );
       setCsvFile(null);
-      await loadInternships();
+      await loadInternships(0, false);
     } catch (err) {
       setUploadError(err.message);
     } finally {
       setUploading(false);
     }
+  }
+
+  async function handleLoadMore() {
+    if (loading || !hasNextPage) {
+      return;
+    }
+    await loadInternships(page + 1, true);
   }
 
   return (
@@ -134,7 +169,7 @@ function InternshipsPage() {
         <button
           type="button"
           className="secondary-button w-full sm:w-auto"
-          onClick={loadInternships}
+          onClick={() => loadInternships(0, false)}
           disabled={loading}
         >
           {loading ? 'Refreshing...' : 'Refresh list'}
@@ -276,7 +311,7 @@ function InternshipsPage() {
               <p className="section-copy">Review live internship postings.</p>
             </div>
             <span className="count-pill">
-              {loading ? 'Loading...' : `${internships.length} total role(s)`}
+              {loading && internships.length === 0 ? 'Loading...' : `${totalInternships} total role(s)`}
             </span>
           </div>
 
@@ -315,38 +350,13 @@ function InternshipsPage() {
             <div className="empty-card">
               <strong className="block">No internships found</strong>
               <p className="mt-2 m-0 leading-7">
-                Create the first role or refresh once new internships are available.
+                Try a broader title, location, stipend, or company filter.
               </p>
             </div>
           ) : null}
 
           <div className="mt-5 grid gap-4">
-            {internships
-              .filter(internship => {
-                // Apply filters
-                if (filters.search) {
-                  const searchLower = filters.search.toLowerCase();
-                  const matchesTitle = internship.title?.toLowerCase().includes(searchLower);
-                  const matchesSkills = internship.requiredSkills?.some(s => s.name?.toLowerCase().includes(searchLower));
-                  const matchesDesc = internship.description?.toLowerCase().includes(searchLower);
-                  if (!matchesTitle && !matchesSkills && !matchesDesc) return false;
-                }
-                if (filters.location) {
-                  const locLower = filters.location.toLowerCase();
-                  if (!internship.location?.toLowerCase().includes(locLower)) return false;
-                }
-                if (filters.minStipend) {
-                  const min = Number(filters.minStipend);
-                  if (internship.stipend < min) return false;
-                }
-                if (filters.company) {
-                  const compLower = filters.company.toLowerCase();
-                  const companyName = internship.organizationName || internship.company?.companyName || '';
-                  if (!companyName.toLowerCase().includes(compLower)) return false;
-                }
-                return true;
-              })
-              .map((internship) => {
+            {internships.map((internship) => {
                 const mockFit = Math.floor(Math.random() * 30) + 70; // Mock fit for demo
                 const fitColor = mockFit >= 90 ? 'text-emerald-500 bg-emerald-500/10' : 'text-indigo-500 bg-indigo-500/10';
 
@@ -418,6 +428,21 @@ function InternshipsPage() {
                 );
               })}
           </div>
+
+          {!loading && internships.length > 0 && hasNextPage ? (
+            <div className="mt-6 flex justify-center">
+              <button
+                type="button"
+                onClick={handleLoadMore}
+                className="secondary-button !px-6 !py-3"
+                disabled={loading}
+              >
+                {loading
+                  ? 'Loading more...'
+                  : `Load More Internships (${remainingCount} remaining)`}
+              </button>
+            </div>
+          ) : null}
         </section>
         )}
       </div>
